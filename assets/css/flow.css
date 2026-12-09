@@ -18,7 +18,7 @@
      krassen en het stof oplichten; het zwart van de foto verdwijnt. */
   background: url('../img/texture.webp') center top / cover no-repeat;
   mix-blend-mode: screen;
-  opacity: 0.35;
+  opacity: 0.2;
 }
 
 /* ---------- Andere pagina's ---------- */
