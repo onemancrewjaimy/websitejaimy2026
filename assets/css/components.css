@@ -49,12 +49,19 @@
   white-space: nowrap;
   cursor: pointer;
   transition: background-color var(--m-in) var(--ease), border-color var(--m-in) var(--ease),
-    transform var(--m-in) var(--ease);
+    transform var(--m-in) var(--ease), box-shadow var(--m-in) var(--ease);
 }
 
 .btn--primary {
   background: var(--c-accent);
   color: var(--c-accent-ink);
+  box-shadow: var(--glow-block);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .btn--primary:hover {
+    box-shadow: var(--glow-block-hi);
+  }
 }
 
 .btn--secondary {

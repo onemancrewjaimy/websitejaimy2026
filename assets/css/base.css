@@ -228,8 +228,12 @@ button {
 
 /* Gloed alleen op een paar oranje teksten, nooit in de achtergrond */
 .eyebrow,
+.hero__kicker,
 .figure__num small,
-.shots__num {
+.shots__num,
+.steps__num,
+.reel__info p,
+.more__title {
   text-shadow: var(--glow-amber);
 }
 
