@@ -14,8 +14,11 @@
   content: '';
   position: absolute;
   inset: 0;
-  background: url('../img/texture.jpg') center / cover no-repeat;
-  opacity: 0.7;
+  /* Staand bestand: valt op elk scherm zonder oprekken. Screen laat alleen de
+     krassen en het stof oplichten; het zwart van de foto verdwijnt. */
+  background: url('../img/texture.webp') center top / cover no-repeat;
+  mix-blend-mode: screen;
+  opacity: 0.35;
 }
 
 /* ---------- Andere pagina's ---------- */
