@@ -226,60 +226,11 @@ button {
   }
 }
 
-/* Sfeer: amber licht dat uit het donker komt, teal alleen als zachte gloed */
-.glow {
-  position: absolute;
-  inset: 0;
-  z-index: -1;
-  overflow: hidden;
-  pointer-events: none;
-}
-
-.glow::before,
-.glow::after {
-  content: '';
-  position: absolute;
-  border-radius: 50%;
-}
-
-.glow::before {
-  width: min(62vw, 880px);
-  aspect-ratio: 1;
-  top: -12%;
-  right: -14%;
-  background: radial-gradient(closest-side, rgba(208, 115, 53, 0.3), rgba(208, 115, 53, 0.08) 55%, transparent);
-}
-
-.glow::after {
-  width: min(48vw, 640px);
-  aspect-ratio: 1;
-  bottom: -18%;
-  left: -12%;
-  background: radial-gradient(closest-side, rgba(20, 138, 138, 0.2), rgba(20, 138, 138, 0.05) 55%, transparent);
-}
-
-.glow--left::before {
-  right: auto;
-  left: -16%;
-  top: 4%;
-}
-
-.glow--left::after {
-  left: auto;
-  right: -10%;
-  bottom: -10%;
-}
-
-.glow--low::before {
-  top: auto;
-  bottom: -30%;
-  right: 12%;
-}
-
-.glow--low::after {
-  bottom: auto;
-  top: -20%;
-  left: -8%;
+/* Gloed alleen op een paar oranje teksten, nooit in de achtergrond */
+.eyebrow,
+.figure__num small,
+.shots__num {
+  text-shadow: var(--glow-amber);
 }
 
 @media (prefers-reduced-motion: reduce) {

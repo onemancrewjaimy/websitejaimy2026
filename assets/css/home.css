@@ -442,10 +442,6 @@
   padding-bottom: 104px;
 }
 
-.home .closing > .glow {
-  display: none;
-}
-
 .home .closing__grid,
 .home .closing__legal {
   border-top: 0;
@@ -461,8 +457,7 @@
 }
 
 .take-hero .hero__shade {
-  background: radial-gradient(70% 55% at 82% 8%, rgba(255, 170, 90, 0.16), transparent 70%),
-    linear-gradient(to top, #202020 0%, rgba(32, 32, 32, 0.84) 22%, rgba(26, 25, 24, 0.28) 56%, rgba(26, 25, 24, 0.5) 100%);
+  background: linear-gradient(to top, #202020 0%, rgba(32, 32, 32, 0.84) 22%, rgba(26, 25, 24, 0.28) 56%, rgba(26, 25, 24, 0.5) 100%);
 }
 
 .take-hero__inner {

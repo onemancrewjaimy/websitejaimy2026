@@ -153,34 +153,6 @@ function buildMobile(gsap) {
   });
 }
 
-/** De gloed beweegt over de hele pagina mee, over sectiegrenzen heen. */
-function buildGlow(gsap) {
-  const warm = document.querySelector('.take-bg__warm');
-  const cool = document.querySelector('.take-bg__cool');
-  if (!warm || !cool) return;
-  const scrollTrigger = { start: 0, end: 'max', scrub: 1.2 };
-  gsap.to(warm, {
-    keyframes: [
-      { xPercent: -62, yPercent: 46 },
-      { xPercent: -8, yPercent: 78 },
-      { xPercent: -70, yPercent: 30 },
-      { xPercent: -30, yPercent: 70 },
-    ],
-    ease: 'none',
-    scrollTrigger,
-  });
-  gsap.to(cool, {
-    keyframes: [
-      { xPercent: 78, yPercent: -50 },
-      { xPercent: 20, yPercent: -84 },
-      { xPercent: 96, yPercent: -34 },
-      { xPercent: 40, yPercent: -74 },
-    ],
-    ease: 'none',
-    scrollTrigger,
-  });
-}
-
 async function initMotion() {
   await new Promise((resolve) => {
     if (document.readyState === 'complete') resolve();
@@ -205,7 +177,6 @@ async function initMotion() {
   const mm = gsap.matchMedia();
   mm.add('(min-width: 900px)', () => buildDesktop(gsap, ScrollTrigger));
   mm.add('(max-width: 899px)', () => buildMobile(gsap));
-  buildGlow(gsap);
 
   // De uitklap verandert de paginahoogte
   document.querySelectorAll('details').forEach((details) => {

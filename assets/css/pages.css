@@ -49,8 +49,7 @@
   inset: 0;
   z-index: -1;
   pointer-events: none;
-  background: radial-gradient(70% 55% at 82% 8%, rgba(255, 170, 90, 0.16), transparent 70%),
-    linear-gradient(to top, rgba(22, 21, 20, 0.96) 0%, rgba(22, 21, 20, 0.82) 24%, rgba(22, 21, 20, 0.28) 56%, rgba(22, 21, 20, 0.5) 100%);
+  background: linear-gradient(to top, rgba(22, 21, 20, 0.96) 0%, rgba(22, 21, 20, 0.82) 24%, rgba(22, 21, 20, 0.28) 56%, rgba(22, 21, 20, 0.5) 100%);
 }
 
 .hero__hud {
@@ -593,7 +592,7 @@
   flex-direction: column;
   padding: calc(var(--nav-top) + var(--nav-h) + clamp(24px, 4vh, 44px)) 0 clamp(24px, 4vh, 40px);
   overflow: hidden;
-  background: radial-gradient(58% 34% at 50% 100%, rgba(208, 115, 53, 0.24), transparent 72%), var(--c-bg);
+  background: var(--c-bg);
 }
 
 .fanpage__head {
