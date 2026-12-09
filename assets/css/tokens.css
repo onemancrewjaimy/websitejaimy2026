@@ -1,5 +1,5 @@
 /* ONEMANCREW — tokens
-   Kleuren en font komen uit de bestaande site (style.css): #202020, #d07335,
+   Kleuren en font komen uit de bestaande site (style.css): #171717 (was #202020), #d07335,
    teal #148a8a, REC-rood #e8432f, Poppins. Poppins staat lokaal in assets/fonts. */
 
 @font-face {
@@ -28,8 +28,8 @@
   color-scheme: dark;
 
   /* Kleur */
-  --c-bg: #202020;
-  --c-bg-deep: #181818;
+  --c-bg: #171717;
+  --c-bg-deep: #111111;
   --c-surface: #282828;
   --c-surface-raised: #2f2f2f;
   --c-ink: #ffffff;

@@ -457,7 +457,7 @@
 }
 
 .take-hero .hero__shade {
-  background: linear-gradient(to top, #202020 0%, rgba(32, 32, 32, 0.84) 22%, rgba(26, 25, 24, 0.28) 56%, rgba(26, 25, 24, 0.5) 100%);
+  background: linear-gradient(to top, #171717 0%, rgba(23, 23, 23, 0.84) 22%, rgba(26, 25, 24, 0.28) 56%, rgba(26, 25, 24, 0.5) 100%);
 }
 
 .take-hero__inner {
@@ -650,7 +650,7 @@ html.lenis body {
   content: '';
   position: absolute;
   inset: 0;
-  background: #202020;
+  background: var(--c-bg);
   opacity: var(--dim, 0);
 }
 
