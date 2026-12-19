@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>Portfolio | ONEMANCREW</title>
-  <meta name="description" content="Bekijk video's van ONEMANCREW voor werving, info en instructie en recruitment advertenties. Filter op categorie en ontdek het resultaat per project.">
+  <meta name="description" content="Bekijk video's van ONEMANCREW voor werving, info en instructie en recruitment advertenties. Filter op categorie en plan daarna een kennismaking.">
   <meta name="theme-color" content="#171717">
   <link rel="canonical" href="https://onemancrew.nl/portfolio">
 
@@ -13,45 +13,115 @@
   <meta property="og:description" content="Werk dat het verschil laat zien: video's voor werving, instructie en advertenties.">
   <meta property="og:url" content="https://onemancrew.nl/portfolio">
   <meta property="og:image" content="https://onemancrew.nl/assets/img/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="ONEMANCREW, videoproductie voor werving, onboarding en instructie">
   <meta property="og:locale" content="nl_NL">
   <meta property="og:site_name" content="ONEMANCREW">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Portfolio | ONEMANCREW">
+  <meta name="twitter:description" content="Werk dat het verschil laat zien: video's voor werving, instructie en advertenties.">
+  <meta name="twitter:image" content="https://onemancrew.nl/assets/img/og-image.jpg">
+  <meta name="twitter:image:alt" content="ONEMANCREW, videoproductie voor werving, onboarding en instructie">
 
-  <link rel="icon" type="image/png" href="assets/icons/favicon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="assets/icons/favicon.png">
   <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
   <link rel="preload" href="assets/fonts/poppins-600.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/poppins-400.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/css/tokens.css?v=20261209d">
-  <link rel="stylesheet" href="assets/css/base.css?v=20261209d">
-  <link rel="stylesheet" href="assets/css/components.css?v=20261209d">
-  <link rel="stylesheet" href="assets/css/pages.css?v=20261209d">
-  <link rel="stylesheet" href="assets/css/flow.css?v=20261209d">
+  <link rel="stylesheet" href="assets/css/tokens.css?v=20261219a">
+  <link rel="stylesheet" href="assets/css/base.css?v=20261219a">
+  <link rel="stylesheet" href="assets/css/components.css?v=20261219a">
+  <link rel="stylesheet" href="assets/css/pages.css?v=20261219a">
+  <link rel="stylesheet" href="assets/css/flow.css?v=20261219a">
 
+  <!-- Structured data (schema.org). Het Organization-blok is op elke pagina gelijk:
+       pas het overal tegelijk aan. -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "LocalBusiness",
-    "name": "ONEMANCREW",
-    "description": "ONEMANCREW maakt wervingsvideo's, info- en instructievideo's en recruitment advertenties voor bedrijven in heel Nederland.",
-    "image": "https://onemancrew.nl/assets/img/og-image.jpg",
-    "url": "https://onemancrew.nl/",
-    "taxID": "93161301",
-    "telephone": "+31624623857",
-    "email": "contact@onemancrew.nl",
-    "address": {
-      "@type": "PostalAddress",
-      "addressLocality": "Limmen",
-      "addressRegion": "Noord-Holland",
-      "addressCountry": "NL"
-    },
-    "areaServed": "NL",
-    "founder": {
-      "@type": "Person",
-      "name": "Jaimy van der Meer"
-    },
-    "sameAs": [
-      "https://www.linkedin.com/company/onemancrew",
-      "https://www.instagram.com/onemancrew.nl"
+    "@graph": [
+      {
+        "@type": [
+          "Organization",
+          "ProfessionalService"
+        ],
+        "@id": "https://onemancrew.nl/#organization",
+        "name": "ONEMANCREW",
+        "url": "https://onemancrew.nl/",
+        "description": "ONEMANCREW maakt wervingsvideo's, info- en instructievideo's en recruitment advertenties voor bedrijven in heel Nederland.",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://onemancrew.nl/assets/img/onemancrew.png",
+          "width": 1920,
+          "height": 1080
+        },
+        "image": "https://onemancrew.nl/assets/img/og-image.jpg",
+        "telephone": "+31624623857",
+        "email": "contact@onemancrew.nl",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Limmen",
+          "addressRegion": "Noord-Holland",
+          "addressCountry": "NL"
+        },
+        "areaServed": [
+          {
+            "@type": "State",
+            "name": "Noord-Holland"
+          },
+          {
+            "@type": "Country",
+            "name": "Nederland"
+          }
+        ],
+        "founder": {
+          "@type": "Person",
+          "@id": "https://onemancrew.nl/over-ons#jaimy",
+          "name": "Jaimy van der Meer"
+        },
+        "identifier": {
+          "@type": "PropertyValue",
+          "name": "KvK",
+          "value": "93161301"
+        },
+        "sameAs": [
+          "https://www.linkedin.com/company/onemancrew",
+          "https://www.instagram.com/onemancrew.nl"
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://onemancrew.nl/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Portfolio",
+            "item": "https://onemancrew.nl/portfolio"
+          }
+        ]
+      },
+      {
+        "@type": "VideoObject",
+        "@id": "https://onemancrew.nl/#video-mileway",
+        "name": "Onboardingvideo voor Mileway",
+        "description": "Welkomstvideo voor nieuwe klanten die net zijn begonnen bij Mileway, gemaakt door ONEMANCREW.",
+        "thumbnailUrl": [
+          "https://onemancrew.nl/assets/img/work/mileway-poster.jpg"
+        ],
+        "uploadDate": "2026-11-12T22:17:00+01:00",
+        "duration": "PT1M15S",
+        "contentUrl": "https://onemancrew.nl/assets/video/mileway-onboarding-web.mp4",
+        "publisher": {
+          "@id": "https://onemancrew.nl/#organization"
+        }
+      }
     ]
   }
   </script>
@@ -61,7 +131,7 @@
 
   <header class="nav" data-nav>
     <div class="nav__pill">
-      <a class="wordmark" href="./" aria-label="ONEMANCREW, naar de homepage"><img src="assets/img/onemancrew-logo.webp" alt="" width="720" height="115"></a>
+      <a class="wordmark" href="./" aria-label="ONEMANCREW, naar de homepage"><img src="assets/img/onemancrew-logo.webp" alt="ONEMANCREW" width="720" height="115"></a>
       <nav class="nav__links" aria-label="Hoofdnavigatie">
         <ul>
           <li><a href="./">Home</a></li>
@@ -127,7 +197,7 @@
 
       <div class="fan" data-fan role="region" aria-roledescription="carrousel" aria-label="Projecten en beelden van achter de schermen">
         <ul class="fan__track">
-          <li class="fan__item" data-category="bts" data-label="Achter de schermen" data-title="Opname in de concertzaal" data-full="assets/img/bts/bts-05.jpg">
+          <li class="fan__item" data-category="bts" data-label="Achter de schermen" data-title="Opname in de concertzaal" data-full="assets/img/bts/bts-05-lg.webp">
             <button type="button" class="fan-card" style="--pos: 38% 50%">
               <img src="assets/img/bts/bts-05-sm.webp" alt="Cameraman achter een broadcastcamera in een concertzaal" width="960" height="720" decoding="async">
               <span class="fan-card__info">
@@ -136,7 +206,7 @@
               </span>
             </button>
           </li>
-          <li class="fan__item" data-category="bts" data-label="Achter de schermen" data-title="Interview op locatie" data-full="assets/img/bts/bts-03.jpg">
+          <li class="fan__item" data-category="bts" data-label="Achter de schermen" data-title="Interview op locatie" data-full="assets/img/bts/bts-03-1440.webp">
             <button type="button" class="fan-card" style="--pos: 50% 62%">
               <img src="assets/img/bts/bts-03-sm.webp" alt="Interviewopstelling met camera en lichtpanelen in een woonkamer" width="720" height="960" decoding="async">
               <span class="fan-card__info">
@@ -145,7 +215,7 @@
               </span>
             </button>
           </li>
-          <li class="fan__item" id="project-05" data-start data-category="info" data-label="Onboardingvideo" data-title="Mileway" data-summary="Welkomstvideo voor nieuwe klanten die net zijn begonnen bij Mileway." data-video="assets/video/mileway-onboarding.mp4" data-poster="assets/img/work/mileway-poster.jpg">
+          <li class="fan__item" id="project-05" data-start data-category="info" data-label="Onboardingvideo" data-title="Mileway" data-summary="Welkomstvideo voor nieuwe klanten die net zijn begonnen bij Mileway." data-video="assets/video/mileway-onboarding-web.mp4" data-video-mobile="assets/video/mileway-onboarding-720.mp4" data-poster="assets/img/work/mileway-poster-lg.webp">
             <button type="button" class="fan-card" aria-haspopup="dialog" style="--pos: 72% 50%">
               <img src="assets/img/work/mileway-poster-lg.webp" alt="Beeld uit de onboardingvideo: presentator in een magazijn van Mileway" width="1280" height="720" decoding="async" fetchpriority="high">
               <span class="fan-card__play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 3.5v17a1 1 0 0 0 1.5.9l14-8.5a1 1 0 0 0 0-1.8l-14-8.5A1 1 0 0 0 6 3.5z"/></svg></span>
@@ -156,7 +226,7 @@
               </span>
             </button>
           </li>
-          <li class="fan__item" data-category="bts" data-label="Achter de schermen" data-title="Opname in de behandelkamer" data-full="assets/img/bts/bts-06.jpg">
+          <li class="fan__item" data-category="bts" data-label="Achter de schermen" data-title="Opname in de behandelkamer" data-full="assets/img/bts/bts-06-lg.webp">
             <button type="button" class="fan-card">
               <img src="assets/img/bts/bts-06-sm.webp" alt="Camera aan een arm boven een behandeling, drie mensen in beschermende kleding" width="720" height="960" decoding="async">
               <span class="fan-card__info">
@@ -165,7 +235,7 @@
               </span>
             </button>
           </li>
-          <li class="fan__item" data-category="bts" data-label="Achter de schermen" data-title="Opname bij het landhuis" data-full="assets/img/bts/bts-04.jpg">
+          <li class="fan__item" data-category="bts" data-label="Achter de schermen" data-title="Opname bij het landhuis" data-full="assets/img/bts/bts-04-lg.webp">
             <button type="button" class="fan-card" style="--pos: 62% 50%">
               <img src="assets/img/bts/bts-04-sm.webp" alt="Filmer legt een bruidspaar vast bij een vijver voor een landhuis" width="800" height="533" decoding="async">
               <span class="fan-card__info">
@@ -211,11 +281,11 @@
       </div>
       <div class="closing__grid">
         <div class="closing__brand">
-          <a class="wordmark" href="./" aria-label="ONEMANCREW, naar de homepage"><img src="assets/img/onemancrew-logo.webp" alt="" width="720" height="115"></a>
+          <a class="wordmark" href="./" aria-label="ONEMANCREW, naar de homepage"><img src="assets/img/onemancrew-logo.webp" alt="ONEMANCREW" width="720" height="115"></a>
           <p class="muted">Video die vacatures sneller vult, onboarding verlicht en kennis vasthoudt. Eenmalig gemaakt, blijvend inzetbaar.</p>
         </div>
         <div>
-          <h3>Navigatie</h3>
+          <p class="closing__heading">Navigatie</p>
           <ul class="closing__list">
             <li><a href="./">Home</a></li>
             <li><a href="./#aanbod">Diensten</a></li>
@@ -225,7 +295,7 @@
           </ul>
         </div>
         <div>
-          <h3>Contact</h3>
+          <p class="closing__heading">Contact</p>
           <ul class="closing__list">
             <li><a href="mailto:contact@onemancrew.nl">contact@onemancrew.nl</a></li>
             <li><a href="tel:+31624623857">+31 6 24623857</a></li>
@@ -233,17 +303,17 @@
           </ul>
         </div>
         <div>
-          <h3>Volgen</h3>
+          <p class="closing__heading">Volgen</p>
           <ul class="closing__list">
-            <li><a href="https://www.linkedin.com/company/onemancrew" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
-            <li><a href="https://www.instagram.com/onemancrew.nl" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+            <li><a href="https://www.linkedin.com/company/onemancrew" target="_blank" rel="noopener noreferrer" aria-label="ONEMANCREW op LinkedIn (opent in een nieuw tabblad)">LinkedIn</a></li>
+            <li><a href="https://www.instagram.com/onemancrew.nl" target="_blank" rel="noopener noreferrer" aria-label="ONEMANCREW op Instagram (opent in een nieuw tabblad)">Instagram</a></li>
           </ul>
         </div>
       </div>
       <div class="closing__legal">
         <p>KvK 93161301</p>
         <p>&copy; <span data-year>2026</span> ONEMANCREW. Alle rechten voorbehouden.</p>
-        <p>Deze website is mogelijk gemaakt door <a class="text-link" href="https://brand-on.org" target="_blank" rel="noopener">brand-on.org</a></p>
+        <p>Deze website is mogelijk gemaakt door <a class="text-link" href="https://brand-on.org" target="_blank" rel="noopener noreferrer">brand-on.org</a></p>
       </div>
     </div>
   </footer>

@@ -690,6 +690,16 @@
   font-weight: 500;
 }
 
+/* Footerkopjes zijn een <p>, geen kop: zelfde look als de vroegere h3 */
+.closing__heading {
+  margin-bottom: var(--s-3);
+  font-size: var(--t-label);
+  font-weight: 500;
+  line-height: 1.25;
+  color: var(--c-ink-muted);
+  text-wrap: balance;
+}
+
 .closing h3 {
   margin-bottom: var(--s-3);
   font-size: var(--t-label);

@@ -547,6 +547,13 @@
   gap: var(--s-2);
 }
 
+/* Echte h2, maar met de look van het label (.tag) dat het eerst was */
+.cert__title {
+  letter-spacing: inherit;
+  color: var(--c-ink-soft); /* zoals .card p */
+  text-wrap: pretty;
+}
+
 @media (max-width: 1023px) {
   .values {
     grid-template-columns: repeat(2, minmax(0, 1fr));

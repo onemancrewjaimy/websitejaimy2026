@@ -71,6 +71,13 @@
   gap: var(--s-5) var(--s-7);
 }
 
+/* Documentaire: de beschrijvende kop is langer dan de oude hashtag; hij breekt af
+   binnen de kolom, zodat de YouTube-knop rechts blijft staan zoals voorheen */
+#documentaire .scene__head--row > div:first-child {
+  flex: 0 1 auto;
+  max-width: 40rem;
+}
+
 /* Op telefoons bepaalt de inhoud de hoogte, zodat er geen lege schermen ontstaan */
 @media (max-width: 899px) {
   .scene {
