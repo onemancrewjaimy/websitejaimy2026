@@ -85,6 +85,8 @@ function initPlayers() {
     const button = player.querySelector('[data-player-play]');
     if (!video || !button) return;
     button.addEventListener('click', () => {
+      // Poster pas nu zetten: met een poster-attribuut in de HTML laadt hij al bij het openen van de pagina
+      if (video.dataset.poster && !video.poster) video.poster = video.dataset.poster;
       player.classList.add('is-playing');
       video.play().catch(() => {
         /* Afspelen geweigerd: de standaard bediening van de video blijft zichtbaar. */

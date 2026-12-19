@@ -133,7 +133,8 @@ export function initFan(root) {
     if (data.video) {
       openModal({
         kind: 'video',
-        src: data.video,
+        // Op een smal scherm de lichtere 720p-versie
+        src: data.videoMobile && window.matchMedia('(max-width: 767px)').matches ? data.videoMobile : data.video,
         poster: data.poster,
         label: data.label,
         title: data.title,

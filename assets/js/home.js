@@ -1,7 +1,7 @@
 /**
  * Homepage "Eén doorlopende take"
  * - Showreel in de hero: laadt pas na de eerste paint, niet bij
- *   prefers-reduced-motion of databesparing. Zonder bestand blijft de foto staan.
+ *   prefers-reduced-motion, databesparing of op een smal (mobiel) scherm. Zonder bestand blijft de foto staan.
  * - Videokaarten bij de diensten: spelen af bij hover (muis) of tik (touch).
  *   De video laadt pas bij de eerste hover of tik.
  */
@@ -10,12 +10,13 @@ import { initTake } from './take.js';
 
 const saveData = navigator.connection?.saveData === true;
 const canHover = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+const narrow = window.matchMedia('(max-width: 767px)').matches;
 
 function initShowreel() {
   const video = document.querySelector('[data-hero-video]');
   if (!video) return;
   const src = video.dataset.src;
-  if (!src || motion.reduced || saveData) {
+  if (!src || motion.reduced || saveData || narrow) {
     video.removeAttribute('autoplay');
     // Zonder showreel valt er niets te pauzeren
     document.querySelectorAll('[data-motion-toggle]').forEach((button) => (button.hidden = true));
