@@ -16,7 +16,7 @@
   inset: 0;
   /* Staand bestand: valt op elk scherm zonder oprekken. Screen laat alleen de
      krassen en het stof oplichten; het zwart van de foto verdwijnt. */
-  background: url('../img/texture.webp') center top / cover no-repeat;
+  background: url('../img/texture-web.webp') center top / cover no-repeat;
   mix-blend-mode: screen;
   opacity: 0.2;
 }
