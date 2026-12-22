@@ -10,7 +10,8 @@
  *    direct als e-mail binnen en de bevestiging verschijnt pas na een
  *    geslaagd antwoord van Web3Forms.
  * 2. Noodoplossing zonder sleutel: het e-mailprogramma van de bezoeker opent
- *    met een ingevulde mail aan het adres in het action-attribuut (mailto:).
+ *    met een ingevulde mail aan het adres in data-mailto. Zonder JavaScript post
+ *    het formulier gewoon naar Web3Forms (het action-attribuut).
  *    Er verschijnt dan geen "verstuurd"-melding, want de bezoeker verstuurt
  *    de mail zelf.
  */
@@ -86,7 +87,7 @@ export function initForm(form) {
     const subject = `Kennismaking: ${TYPE_LABELS[data.videoType] || 'video'}${data.company ? ` voor ${data.company}` : ''}`;
 
     if (!endpoint) {
-      const address = form.getAttribute('action').replace(/^mailto:/, '');
+      const address = form.dataset.mailto || 'contact@onemancrew.nl';
       window.location.href = `mailto:${address}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(mailBody(data))}`;
       setStatus('Je e-mailprogramma opent met je aanvraag. Verstuur de mail om hem af te ronden.');
       return;
