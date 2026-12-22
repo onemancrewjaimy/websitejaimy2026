@@ -77,12 +77,12 @@ export function openModal({ kind, src, poster, alt, label, title, summary, trigg
   const heading = element('h2', '', title);
   heading.id = 'modal-title';
   const parts = [];
-  if (label) parts.push(element('p', 'tag', label));
+  if (label) parts.push(element('p', 'label', label));
   parts.push(heading);
   if (summary) parts.push(element('p', '', summary));
   if (kind === 'video') {
-    const row = element('div', 'btn-row');
-    const cta = element('a', 'btn btn--primary', 'Plan een kennismaking');
+    const row = element('div', 'rij');
+    const cta = element('a', 'knop', 'Plan een kennismaking');
     cta.href = 'contact';
     row.append(cta);
     parts.push(row);

@@ -1,0 +1,12 @@
+{
+  "name": "onemancrew-website",
+  "private": true,
+  "description": "Statische site voor onemancrew.nl (GitHub Pages). npm is alleen nodig om het 3D-logo opnieuw te bundelen; de gebundelde file staat in git, dus de site zelf heeft geen buildstap.",
+  "scripts": {
+    "bundel-3d": "esbuild assets/js/src/logo3d.js --bundle --minify --format=esm --target=es2020 --outfile=assets/js/logo3d.min.js --legal-comments=eof"
+  },
+  "devDependencies": {
+    "esbuild": "^0.24.0",
+    "three": "0.160.0"
+  }
+}
