@@ -1,0 +1,20 @@
+/* ONEMANCREW, Over Jaimy */
+.paginafoto { margin-top: var(--s3); aspect-ratio: 4 / 3; }
+@media (min-width: 768px) { .paginafoto { aspect-ratio: 2 / 1; margin-top: var(--s4); } }
+
+.verhaal .in { display: grid; gap: var(--s5); }
+.verhaal .tekst-stuk { margin-top: var(--s4); }
+.verhaal .pijl { margin-top: var(--s3); }
+.verhaal .foto { aspect-ratio: 4 / 5; object-position: 50% 64%; }
+@media (min-width: 900px) { .verhaal .in { grid-template-columns: 7fr 5fr; gap: var(--s7); align-items: start; } .verhaal .foto { position: sticky; top: calc(var(--kop) + var(--s4)); } }
+
+.waarden .raster { margin-top: var(--s5); }
+.certificaat { margin-top: var(--s2); display: grid; gap: var(--s1); }
+.certificaat h3 { margin-top: var(--s1); }
+@media (min-width: 640px) { .certificaat { margin-top: var(--s3); } }
+
+.galerij__raster { display: grid; gap: var(--s2); margin-top: var(--s5); }
+.galerij__knop { display: block; width: 100%; padding: 0; border: 0; border-radius: var(--rond); overflow: hidden; background: var(--grafiet); cursor: zoom-in; }
+.galerij__knop img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; transition: transform .6s cubic-bezier(.2, .7, .2, 1); }
+.galerij__knop:hover img { transform: scale(1.03); }
+@media (min-width: 640px) { .galerij__raster { grid-template-columns: 1fr 1fr; gap: var(--s3); } }

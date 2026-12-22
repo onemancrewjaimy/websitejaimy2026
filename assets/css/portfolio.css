@@ -1,0 +1,32 @@
+/* ONEMANCREW, Portfolio: filters en projecten. Op mobiel één kolom met grote beelden. */
+.filters { display: flex; flex-wrap: wrap; gap: var(--s1); margin-top: var(--s1); }
+.filter { display: inline-flex; align-items: center; min-height: 44px; padding: 0 var(--s3); border: 1px solid var(--lijn); border-radius: 99px; background: none; font-size: 16px; font-weight: 500; cursor: pointer; }
+.filter:hover { border-color: var(--oranje); }
+.filter[aria-pressed="true"] { background: var(--wit); border-color: var(--wit); color: var(--zwart); }
+
+.projecten { display: grid; gap: var(--s6); }
+.project { display: grid; gap: var(--s3); align-content: start; }
+.project[hidden] { display: none; }
+.project__tekst { display: grid; gap: var(--s1); }
+.project__tekst h2 { font-size: clamp(28px, 3vw, 40px); }
+.project__tekst > p:not(.label) { color: var(--grijs); max-width: 52ch; }
+.project__tekst a { text-decoration-color: var(--oranje); text-decoration-thickness: 2px; text-underline-offset: 6px; }
+.project:target .speler { outline: 3px solid var(--oranje); outline-offset: 4px; }
+
+.meer { margin-top: var(--s2); }
+.meer summary { display: inline-flex; align-items: center; gap: var(--s1); min-height: 44px; font-weight: 500; cursor: pointer; list-style: none; }
+.meer summary::-webkit-details-marker { display: none; }
+.meer summary::after { content: ""; width: 10px; height: 10px; background: var(--oranje); clip-path: polygon(0 0, 100% 50%, 0 100%); transform: rotate(90deg); transition: transform .2s; }
+.meer[open] summary::after { transform: rotate(-90deg); }
+.meer__tekst { display: grid; gap: var(--s3); margin-top: var(--s2); color: var(--grijs); font-size: 16px; }
+.credits { display: grid; gap: var(--s1); }
+.credits dt { color: var(--wit); font-weight: 500; }
+blockquote { display: grid; gap: var(--s2); padding-left: var(--s3); border-left: 3px solid var(--diep); }
+
+.leeg { display: grid; gap: var(--s2); justify-items: start; }
+.leeg[hidden] { display: none; }
+.leeg__tekst { color: var(--wit) !important; margin: 0 !important; }
+
+@media (min-width: 1024px) {
+  .projecten { grid-template-columns: 1fr 1fr; gap: var(--s6) var(--s4); }
+}
