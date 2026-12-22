@@ -2,43 +2,46 @@
 <html lang="nl">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>ONEMANCREW | Videoproductie voor werving en instructie</title>
-  <meta name="description" content="ONEMANCREW maakt wervingsvideo's, instructievideo's en recruitment advertenties die vacatures sneller vullen. Vanuit Limmen. Plan een kennismaking.">
-  <meta name="theme-color" content="#171717">
+  <meta name="description" content="ONEMANCREW maakt wervingsvideo's, instructievideo's en recruitment advertenties. Eén maker, één aanspreekpunt. Vanuit Limmen, door heel Nederland.">
+  <meta name="theme-color" content="#000000">
   <link rel="canonical" href="https://onemancrew.nl/">
 
   <meta property="og:type" content="website">
   <meta property="og:title" content="ONEMANCREW | Videoproductie voor werving en instructie">
-  <meta property="og:description" content="Video die vacatures sneller vult, onboarding verlicht en kennis vasthoudt. Ontdek wat ONEMANCREW voor jouw bedrijf kan maken.">
+  <meta property="og:description" content="Een crew van één, het resultaat van een heel team. Wervingsvideo's, instructievideo's en recruitment advertenties.">
   <meta property="og:url" content="https://onemancrew.nl/">
-  <meta property="og:image" content="https://onemancrew.nl/assets/img/og-image.jpg">
+  <meta property="og:image" content="https://onemancrew.nl/assets/img/deel/onemancrew.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="ONEMANCREW, videoproductie voor werving, onboarding en instructie">
+  <meta property="og:image:alt" content="ONEMANCREW, video die vacatures vult">
   <meta property="og:locale" content="nl_NL">
   <meta property="og:site_name" content="ONEMANCREW">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="ONEMANCREW | Videoproductie voor werving en instructie">
-  <meta name="twitter:description" content="Video die vacatures sneller vult, onboarding verlicht en kennis vasthoudt. Ontdek wat ONEMANCREW voor jouw bedrijf kan maken.">
-  <meta name="twitter:image" content="https://onemancrew.nl/assets/img/og-image.jpg">
-  <meta name="twitter:image:alt" content="ONEMANCREW, videoproductie voor werving, onboarding en instructie">
+  <meta name="twitter:description" content="Een crew van één, het resultaat van een heel team. Wervingsvideo's, instructievideo's en recruitment advertenties.">
+  <meta name="twitter:image" content="https://onemancrew.nl/assets/img/deel/onemancrew.jpg">
+  <meta name="twitter:image:alt" content="ONEMANCREW, video die vacatures vult">
 
-  <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32.png">
-  <link rel="icon" type="image/png" sizes="512x512" href="assets/icons/favicon.png">
+  <link rel="icon" href="assets/img/logo/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/icons/favicon-32.png" sizes="32x32" type="image/png">
   <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
-  <link rel="preload" as="image" type="image/avif" imagesrcset="assets/img/bts/bts-05-480.avif 480w, assets/img/bts/bts-05-960.avif 960w, assets/img/bts/bts-05-1440.avif 1440w, assets/img/bts/bts-05-1920.avif 1920w" imagesizes="(max-width: 767px) 300vw, 100vw" fetchpriority="high">
   <link rel="preload" href="assets/fonts/poppins-600.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="assets/fonts/poppins-400.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/css/tokens.css?v=20261219a">
-  <link rel="stylesheet" href="assets/css/base.css?v=20261219a">
-  <link rel="stylesheet" href="assets/css/components.css?v=20261219a">
-  <link rel="stylesheet" href="assets/css/pages.css?v=20261219a">
-  <link rel="stylesheet" href="assets/css/flow.css?v=20261219a">
-  <link rel="stylesheet" href="assets/css/home.css?v=20261219a">
+  <script>
+    /* Oude ankers van de onepager wijzen naar de nieuwe pagina's */
+    (function () {
+      var naar = { '#aanbod': 'diensten', '#werkwijze': 'diensten#werkwijze', '#documentaire': 'portfolio#project-06' }[location.hash];
+      if (naar) { location.replace(naar); return; }
+      /* 3D aan als de browser WebGL heeft en 'minder beweging' uit staat; anders een stilstaande pagina */
+      if (window.WebGLRenderingContext && !matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('live');
+    })();
+  </script>
+  <link rel="stylesheet" href="assets/css/site.css?v=20261222">
+  <link rel="stylesheet" href="assets/css/home.css?v=20261222">
+  <script type="module" src="assets/js/site.js?v=20261222"></script>
 
-  <!-- Structured data (schema.org). Het Organization-blok is op elke pagina gelijk:
-       pas het overal tegelijk aan. -->
+  <!-- Structured data (schema.org). Het Organization-blok is op elke pagina gelijk: pas het overal tegelijk aan. -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -54,11 +57,11 @@
         "description": "ONEMANCREW maakt wervingsvideo's, info- en instructievideo's en recruitment advertenties voor bedrijven in heel Nederland.",
         "logo": {
           "@type": "ImageObject",
-          "url": "https://onemancrew.nl/assets/img/onemancrew.png",
-          "width": 1920,
-          "height": 1080
+          "url": "https://onemancrew.nl/assets/img/logo/icoon.png",
+          "width": 1933,
+          "height": 2000
         },
-        "image": "https://onemancrew.nl/assets/img/og-image.jpg",
+        "image": "https://onemancrew.nl/assets/img/deel/onemancrew.jpg",
         "telephone": "+31624623857",
         "email": "contact@onemancrew.nl",
         "address": {
@@ -138,379 +141,185 @@
   }
   </script>
 </head>
-<body class="home" data-home>
-  <a class="skip-link" href="#main">Direct naar inhoud</a>
+<body class="home">
+<a class="skip" href="#main">Direct naar inhoud</a>
 
-  <header class="nav" data-nav>
-    <div class="nav__pill">
-      <a class="wordmark" href="./" aria-label="ONEMANCREW, naar de homepage"><img src="assets/img/onemancrew-logo.webp" alt="ONEMANCREW" width="720" height="115"></a>
-      <nav class="nav__links" aria-label="Hoofdnavigatie">
-        <ul>
-          <li><a href="./" aria-current="page">Home</a></li>
-          <li><a href="#aanbod">Diensten</a></li>
-          <li><a href="over-ons">Over Jaimy</a></li>
-          <li><a href="portfolio">Portfolio</a></li>
-          <li><a href="contact">Contact</a></li>
-        </ul>
-      </nav>
-      <a class="btn btn--primary btn--sm nav__cta" href="contact">Plan een kennismaking</a>
-      <button type="button" class="nav__toggle" data-menu-toggle aria-expanded="false" aria-controls="menu" aria-label="Menu openen">
-        <span></span><span></span>
-      </button>
-    </div>
-  </header>
-
-  <div class="menu" id="menu" data-menu data-lenis-prevent hidden>
-    <nav aria-label="Mobiele navigatie">
-      <ul class="menu__list">
+<header class="kop">
+  <a class="kop__logo" href="./" aria-label="ONEMANCREW, naar de homepage"><img src="assets/img/logo/logo-liggend.svg" alt="ONEMANCREW" width="198" height="35"></a>
+  <nav aria-label="Hoofdmenu">
+    <div class="menu" id="menu">
+      <ul class="menu__links">
         <li><a href="./" aria-current="page">Home</a></li>
-        <li><a href="#aanbod">Diensten</a></li>
-        <li><a href="over-ons">Over Jaimy</a></li>
+        <li><a href="diensten">Diensten</a></li>
         <li><a href="portfolio">Portfolio</a></li>
+        <li><a href="over-ons">Over Jaimy</a></li>
         <li><a href="contact">Contact</a></li>
       </ul>
-    </nav>
-    <div class="menu__foot">
-      <a class="btn btn--primary" href="contact">Plan een kennismaking</a>
-      <a class="menu__contact" href="tel:+31624623857">+31 6 24623857</a>
-      <a class="menu__contact" href="mailto:contact@onemancrew.nl">contact@onemancrew.nl</a>
+      <div class="menu__contact">
+        <a href="tel:+31624623857">+31 6 24623857</a>
+        <a href="mailto:contact@onemancrew.nl">contact@onemancrew.nl</a>
+      </div>
     </div>
-  </div>
+    <a class="knop" href="contact">Kennismaken</a>
+    <button class="menuknop" type="button" data-menuknop aria-controls="menu" aria-expanded="false" aria-label="Menu openen"><i></i><i></i></button>
+  </nav>
+</header>
 
-  <!-- Eén doorlopende take: vaste achtergrond met gloed en HUD over de hele pagina -->
-  <div class="take-bg" aria-hidden="true"></div>
-  <div class="take-hud">
-    <div class="take-hud__rec">
-      <span class="rec" aria-hidden="true"><span class="rec__dot"></span>REC <span data-take-timecode>00:00:00:00</span></span>
-      <button type="button" class="hero__pause" data-motion-toggle aria-pressed="false" aria-label="Beweging pauzeren">
-        <svg class="icon-pause" viewBox="0 0 14 14" fill="currentColor" aria-hidden="true"><rect x="2" y="1" width="3.5" height="12" rx="1"/><rect x="8.5" y="1" width="3.5" height="12" rx="1"/></svg>
-        <svg class="icon-play" viewBox="0 0 14 14" fill="currentColor" aria-hidden="true"><path d="M3 1.2v11.6a.6.6 0 0 0 .9.5l9.3-5.8a.6.6 0 0 0 0-1L3.9.7a.6.6 0 0 0-.9.5z"/></svg>
-      </button>
-    </div>
-    <p class="take-hud__scene" aria-hidden="true" data-take-scene>01 / SHOWREEL</p>
-  </div>
-
-  <main id="main">
-    <!-- 01 SHOWREEL: schermvullende showreel, één kop, één knop.
-         De showreel (assets/video/showreel.mp4) speelt gedempt en op lage dekking,
-         zodat de kop leesbaar blijft. De foto is de poster tot de video speelt. -->
-    <section class="hero take-hero" id="top" data-hero data-scene="Showreel" aria-labelledby="hero-heading">
-      <div class="hero__media">
-        <picture>
-          <source type="image/avif" srcset="assets/img/bts/bts-05-480.avif 480w, assets/img/bts/bts-05-960.avif 960w, assets/img/bts/bts-05-1440.avif 1440w, assets/img/bts/bts-05-1920.avif 1920w" sizes="(max-width: 767px) 300vw, 100vw">
-          <source type="image/webp" srcset="assets/img/bts/bts-05-480.webp 480w, assets/img/bts/bts-05-960.webp 960w, assets/img/bts/bts-05-1440.webp 1440w, assets/img/bts/bts-05-1920.webp 1920w" sizes="(max-width: 767px) 300vw, 100vw">
-          <img class="hero__img" src="assets/img/bts/bts-05.jpg" alt="Cameraman achter een broadcastcamera in een concertzaal met warm verlichte houten wanden" width="2000" height="1500" fetchpriority="high" decoding="async">
+<main id="main">
+<section class="podium" id="intro" aria-label="Intro">
+  <div class="scherm">
+    <div class="beeld" id="foto1">
+      <picture>
+          <source type="image/avif" srcset="assets/img/bts/bts-05-480.avif 480w, assets/img/bts/bts-05-960.avif 960w, assets/img/bts/bts-05-1440.avif 1440w, assets/img/bts/bts-05-1920.avif 1920w" sizes="100vw">
+          <source type="image/webp" srcset="assets/img/bts/bts-05-480.webp 480w, assets/img/bts/bts-05-960.webp 960w, assets/img/bts/bts-05-1440.webp 1440w, assets/img/bts/bts-05-1920.webp 1920w" sizes="100vw">
+          <img src="assets/img/bts/bts-05.jpg" alt="Jaimy achter een broadcastcamera in een concertzaal" width="2000" height="1500" loading="lazy" decoding="async">
         </picture>
-        <video class="hero__video" data-hero-video data-src="assets/video/showreel.mp4" autoplay muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
-      </div>
-      <div class="hero__shade" aria-hidden="true"></div>
-      <div class="wrap take-hero__inner">
-        <h1 id="hero-heading"><span class="line"><span>Video die</span></span> <span class="line"><span>vacatures vult</span></span></h1>
-        <a class="btn btn--primary take-hero__cta" href="contact">Plan een kennismaking
-          <svg class="arrow" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9h12M10 4l5 5-5 5"/></svg>
-        </a>
-      </div>
-    </section>
+      <video muted loop playsinline preload="none" data-src="assets/video/showreel.mp4" aria-hidden="true" tabindex="-1"></video>
+    </div>
+    <div class="reelkop" id="kop1"><p class="groot">Video die<br>vacatures vult</p><a class="knop" href="contact">Plan een kennismaking</a></div>
+    <div class="doek" id="doek1"><img src="assets/img/logo/icoon.svg" alt="" width="870" height="900" fetchpriority="high"></div>
+    <div class="tekst t1"><h1 class="groot">Van voren<br>één man.</h1><p>ONEMANCREW is het videobedrijf van Jaimy van der Meer. Eén maker, één aanspreekpunt.</p></div>
+    <div class="tekst t2"><p class="groot">Van opzij<br>een film.</p><p>Van concept tot montage. Het resultaat van een heel team.</p></div>
+    <div class="hint" aria-hidden="true"><svg viewBox="0 0 10 10"><path d="M1 0 10 5 1 10z"/></svg>Scroll en loop eromheen</div>
+  </div>
+</section>
 
-    <!-- 02 DIENSTEN: drie videokaarten, spelen af bij hover of tik.
-         Eén kaart tegelijk; de foto is de poster. -->
-    <section class="scene" id="aanbod" data-scene="Diensten" aria-labelledby="aanbod-heading">
-      <div class="wrap">
-        <div class="scene__head">
-          <h2 id="aanbod-heading">Wat ONEMANCREW voor je maakt</h2>
-          <p class="lead">Drie soorten video, elk met een concreet doel voor je bedrijf.</p>
-        </div>
-        <div class="reels">
-          <article class="reel" data-reel>
-            <button type="button" class="reel__media" data-reel-toggle style="--pos: 50% 50%" aria-label="Speel het voorbeeld van wervingsvideo's af">
-              <picture>
-                <source type="image/avif" srcset="assets/img/work/dienst-werving-poster-480.avif 480w, assets/img/work/dienst-werving-poster-800.avif 800w, assets/img/work/dienst-werving-poster-1200.avif 1200w" sizes="(min-width: 900px) 960px, 134vw">
-                <source type="image/webp" srcset="assets/img/work/dienst-werving-poster-480.webp 480w, assets/img/work/dienst-werving-poster-800.webp 800w, assets/img/work/dienst-werving-poster-1200.webp 1200w, assets/img/work/dienst-werving-poster.webp 1592w" sizes="(min-width: 900px) 960px, 134vw">
-                <img src="assets/img/work/dienst-werving-poster.webp" alt="" width="1592" height="887" loading="lazy" decoding="async">
-              </picture>
-              <!-- Speelt alleen af bij hover of tik; laadt pas op dat moment -->
-              <video data-src="assets/video/dienst-werving.mp4" data-start="7.19" muted loop playsinline preload="none" tabindex="-1"></video>
-            </button>
-            <span class="rec reel__rec" aria-hidden="true"><span class="rec__dot"></span>REC</span>
-            <div class="reel__info">
-              <h3>Wervingsvideo's</h3>
-              <p>Echt, zonder acteurs</p>
-              <a class="reel__link" href="portfolio?filter=werving" aria-label="Bekijk voorbeelden van wervingsvideo's">Bekijk voorbeelden
-                <svg class="arrow" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9h12M10 4l5 5-5 5"/></svg>
-              </a>
-            </div>
-          </article>
-          <article class="reel" data-reel>
-            <button type="button" class="reel__media" data-reel-toggle style="--pos: 47% 50%" aria-label="Speel het voorbeeld van info- en instructievideo's af">
-              <picture>
-                <source type="image/avif" srcset="assets/img/work/dienst-instructie-poster-480.avif 480w, assets/img/work/dienst-instructie-poster-800.avif 800w, assets/img/work/dienst-instructie-poster-1200.avif 1200w" sizes="(min-width: 900px) 960px, 134vw">
-                <source type="image/webp" srcset="assets/img/work/dienst-instructie-poster-480.webp 480w, assets/img/work/dienst-instructie-poster-800.webp 800w, assets/img/work/dienst-instructie-poster-1200.webp 1200w, assets/img/work/dienst-instructie-poster.webp 1595w" sizes="(min-width: 900px) 960px, 134vw">
-                <img src="assets/img/work/dienst-instructie-poster.webp" alt="" width="1595" height="891" loading="lazy" decoding="async">
-              </picture>
-              <!-- Speelt alleen af bij hover of tik; laadt pas op dat moment -->
-              <video data-src="assets/video/dienst-instructie.mp4" data-start="4" muted loop playsinline preload="none" tabindex="-1"></video>
-            </button>
-            <span class="rec reel__rec" aria-hidden="true"><span class="rec__dot"></span>REC</span>
-            <div class="reel__info">
-              <h3>Info- en instructievideo's</h3>
-              <p>Eén keer uitleggen</p>
-              <a class="reel__link" href="portfolio?filter=info" aria-label="Bekijk voorbeelden van info- en instructievideo's">Bekijk voorbeelden
-                <svg class="arrow" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9h12M10 4l5 5-5 5"/></svg>
-              </a>
-            </div>
-          </article>
-          <article class="reel" data-reel>
-            <button type="button" class="reel__media" data-reel-toggle style="--pos: 50% 50%" aria-label="Speel het voorbeeld van recruitment advertenties af">
-              <picture>
-                <source type="image/avif" srcset="assets/img/work/dienst-advertenties-poster-480.avif 480w, assets/img/work/dienst-advertenties-poster-800.avif 800w, assets/img/work/dienst-advertenties-poster-1200.avif 1200w" sizes="(min-width: 900px) 960px, 134vw">
-                <source type="image/webp" srcset="assets/img/work/dienst-advertenties-poster-480.webp 480w, assets/img/work/dienst-advertenties-poster-800.webp 800w, assets/img/work/dienst-advertenties-poster-1200.webp 1200w, assets/img/work/dienst-advertenties-poster.webp 1593w" sizes="(min-width: 900px) 960px, 134vw">
-                <img src="assets/img/work/dienst-advertenties-poster.webp" alt="" width="1593" height="890" loading="lazy" decoding="async">
-              </picture>
-              <!-- Speelt alleen af bij hover of tik; laadt pas op dat moment -->
-              <video data-src="assets/video/dienst-advertenties.mp4" data-start="5" muted loop playsinline preload="none" tabindex="-1"></video>
-            </button>
-            <span class="rec reel__rec" aria-hidden="true"><span class="rec__dot"></span>REC</span>
-            <div class="reel__info">
-              <h3>Recruitment advertenties</h3>
-              <p>Opvallen op social</p>
-              <a class="reel__link" href="portfolio?filter=advertenties" aria-label="Bekijk voorbeelden van recruitment advertenties">Bekijk voorbeelden
-                <svg class="arrow" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9h12M10 4l5 5-5 5"/></svg>
-              </a>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
+<section class="band reel-los" aria-labelledby="reel-kop">
+  <div class="in">
+    <h2 id="reel-kop">Video die vacatures vult</h2>
+    <div class="speler" data-speler>
+      <picture>
+          <source type="image/avif" srcset="assets/img/bts/bts-05-480.avif 480w, assets/img/bts/bts-05-960.avif 960w, assets/img/bts/bts-05-1440.avif 1440w, assets/img/bts/bts-05-1920.avif 1920w" sizes="(min-width: 1300px) 1240px, 100vw">
+          <source type="image/webp" srcset="assets/img/bts/bts-05-480.webp 480w, assets/img/bts/bts-05-960.webp 960w, assets/img/bts/bts-05-1440.webp 1440w, assets/img/bts/bts-05-1920.webp 1920w" sizes="(min-width: 1300px) 1240px, 100vw">
+          <img src="assets/img/bts/bts-05.jpg" alt="" width="2000" height="1500" loading="lazy" decoding="async" style="object-position: 40% 40%">
+        </picture>
+      <video playsinline preload="none" data-src="assets/video/showreel.mp4" data-poster="assets/img/bts/bts-05-1440.webp" aria-label="Showreel van ONEMANCREW"></video>
+      <button class="speler__knop" type="button" aria-label="Speel de showreel af"><span class="speel" aria-hidden="true"><svg viewBox="0 0 87 100"><path d="M0 0 87 50 0 100z"/></svg></span></button>
+    </div>
+    <a class="knop" href="contact">Plan een kennismaking</a>
+  </div>
+</section>
 
-    <!-- 03 DOCUMENTAIRE: YouTube-video. De speler van YouTube laadt pas na een klik op afspelen;
-         tot die tijd staat alleen de thumbnail er (snel, en YouTube plaatst nog geen cookies). -->
-    <section class="scene" id="documentaire" data-scene="Documentaire" aria-labelledby="docu-heading">
-      <div class="wrap">
-        <div class="scene__head scene__head--row">
-          <div>
-            <p class="eyebrow">#TESSURVIVESEPSIS</p>
-            <h2 id="docu-heading">Documentaire: Tess over haar herstel na sepsis</h2>
-            <p class="lead">Documentaire over Tess Willemse en haar behandeling in Australië na sepsis.</p>
-          </div>
-          <div class="btn-row">
-            <a class="btn btn--secondary" href="https://youtu.be/fIsMEhKlXpw" target="_blank" rel="noopener noreferrer">Bekijk op YouTube</a>
-          </div>
-        </div>
-        <div class="docu-stage">
-          <div class="player" data-youtube="fIsMEhKlXpw" data-title="TESSURVIVESEPSIS, documentaire">
-            <picture>
-              <source type="image/avif" srcset="assets/img/work/tess-poster-800.avif 800w, assets/img/work/tess-poster-1200.avif 1200w" sizes="(min-width: 900px) 1200px, 100vw">
-              <source type="image/webp" srcset="assets/img/work/tess-poster-800.webp 800w, assets/img/work/tess-poster-1200.webp 1200w, assets/img/work/tess-poster.webp 1600w" sizes="(min-width: 900px) 1200px, 100vw">
-              <img class="player__poster" src="assets/img/work/tess-poster.webp" alt="" width="1600" height="781" loading="lazy" decoding="async">
-            </picture>
-            <button type="button" class="player__play" data-youtube-play aria-label="Speel de documentaire TESSURVIVESEPSIS af">
-              <span class="player__disc"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 3.5v17a1 1 0 0 0 1.5.9l14-8.5a1 1 0 0 0 0-1.8l-14-8.5A1 1 0 0 0 6 3.5z"/></svg></span>
-            </button>
-          </div>
-        </div>
-        <details class="more">
-          <summary class="more__toggle"><span class="more__closed">Lees meer</span><span class="more__open">Lees minder</span></summary>
-          <div class="more__body more__body--story">
-            <div class="credits">
-              <p><span>Gemaakt door</span> Jaimy van der Meer</p>
-              <p><span>In samenwerking met</span> Rob Prass - Angelica Baltus</p>
-              <p><span>Met ondersteuning van</span> Suzan Verkaart</p>
-              <p><span>Featuring</span> Tess Willemse, Liz Willemse, Mieke Willemse en Sanne Uittenbogaard.</p>
-            </div>
-            <div class="story-text">
-              <p>Castricum - De 21-jarige Tess Willemse lijdt aan het Post-Sepsis Syndroom, een verzameling klachten die mensen kunnen krijgen na een ernstige bloedvergiftiging (sepsis). Ook als de infectie is overwonnen, blijven zij vaak lange tijd met gezondheidsproblemen zitten. Vorig jaar werd een crowdfunding gestart voor de behandeling van Tess in Australië. Die is inmiddels geslaagd. Belangstellenden kunnen het resultaat van de afgelopen maanden zien in een documentaire die op 19 maart in het Corso theater wordt vertoond.</p>
-              <p>Deze krant besteedde vorig jaar verschillende keren aandacht aan de ziekte van Tess. Met de opbrengst van de crowdfundingsactie is zij begin september vorig jaar afgereisd naar Australië, omdat zij alleen daar kon worden behandeld aan het Post Sepsis Syndroom. Zij kwam eind november terug. Tijdens haar verblijf werd Tess al die tijd vergezeld door haar moeder. Daarnaast wisselden haar vader, opa en tante elkaar af. Ze vertelt hoe het nu met haar gaat: „Het was een hele bijzondere en helpende therapie. Het heeft er onder andere voor gezorgd dat ik mij niet meer steeds zo ziek voel na een kleine activiteit. In feite hebben ze mijn zenuwstelsel gereset door middel van oefeningen, waarbij de blokkades in je lichaam worden geactiveerd om vervolgens te kalmeren. Die oefeningen doe ik op een fitnessapparaat met weinig tegengewicht, maar het voelt als heel zwaar.</p>
-              <p>Ik doe deze oefeningen nu vijf keer per week bij Personal Gym die daarvoor een speciale ruimte beschikbaar heeft gesteld. Met de therapie ga ik door in Utrecht, maar ik hou ook contact met mijn therapeut in Australië. Hopelijk heb ik dan in de toekomst meer energie om met de studie NeuroPhysics te starten.”</p>
-              <p>Angélica Baltus, die zich met Suzan Verkaart sterk heeft gemaakt voor de crowdfunding van Tess, laat weten hoe de actie is verlopen: „We zijn in december met de activiteiten gestopt. De teller stond toen op ruim € 55.000,-. In totaal zijn er 1.083 donaties binnengekomen, waar we heel blij mee waren. Dat bedrag was ook hard nodig en is volledig besteed. We willen nu iets terugdoen en hebben een documentaire laten maken die een terugblik laat zien op de periode van Tess voor en tijdens sepsis, het verblijf in Australië en hoe het nu met haar gaat. Onemancrew heeft de documentaire gemaakt, Suzan en ik waren verantwoordelijk voor de productie, onder regie van Rob Prass. We willen met deze docu bereiken dat er meer bekend wordt over sepsis, want dat ontbreekt er nog aan bij deze sluipmoordenaar.”</p>
-            </div>
-          </div>
-        </details>
+<section class="band over" aria-labelledby="over-kop">
+  <div class="in">
+    <div>
+      <h2 id="over-kop">Een crew van één, het resultaat van een heel team</h2>
+      <div class="tekst-stuk">
+        <p class="wit">Ik ben Jaimy. Al meer dan zeven jaar maak ik video's voor bedrijven die iets willen laten zien: een vacature, een werkproces of een verhaal dat verteld moet worden.</p>
+        <p>Je schakelt rechtstreeks met mij. Geen accountmanager die dingen doorvertaalt en geen wisselende crew. Vraagt een opdracht om extra handen, dan huur ik die gericht in. Jij houdt één aanspreekpunt.</p>
+        <p>Ik werk vanuit Limmen en kom door heel Nederland naar je toe. Met een EASA A2-certificaat maak ik ook dronebeelden.</p>
       </div>
-    </section>
+      <a class="pijl" href="over-ons">Meer over Jaimy</a>
+    </div>
+    <picture>
+          <source type="image/avif" srcset="assets/img/bts/bts-03-480.avif 480w, assets/img/bts/bts-03-720.avif 720w, assets/img/bts/bts-03-1080.avif 1080w, assets/img/bts/bts-03-1440.avif 1440w" sizes="(min-width: 900px) 40vw, 100vw">
+          <source type="image/webp" srcset="assets/img/bts/bts-03-480.webp 480w, assets/img/bts/bts-03-720.webp 720w, assets/img/bts/bts-03-1080.webp 1080w, assets/img/bts/bts-03-1440.webp 1440w" sizes="(min-width: 900px) 40vw, 100vw">
+          <img class="foto" src="assets/img/bts/bts-03.jpg" alt="Interviewopstelling met camera en twee lampen in een woonkamer" width="1500" height="2000" loading="lazy" decoding="async">
+        </picture>
+  </div>
+</section>
 
-    <!-- 04 RESULTAAT: problemen en resultaten in één rij met grote cijfers -->
-    <section class="scene" id="resultaat" data-scene="Resultaat" aria-labelledby="resultaat-heading">
-      <div class="wrap">
-        <div class="scene__head">
-          <h2 id="resultaat-heading">Wat video je oplevert</h2>
-          <p class="lead">Geen garanties, maar de richting die klanten vaak zien na een goede video.</p>
-        </div>
-        <ul class="figures">
-          <li class="figure">
-            <p class="figure__num">100<small>%</small></p>
-            <p class="figure__note">betere kandidaten</p>
-            <p class="tag">Wervingsvideo</p>
-          </li>
-          <li class="figure">
-            <p class="figure__num">5,5<small>uur</small></p>
-            <p class="figure__note">per week</p>
-            <p class="tag">Instructievideo</p>
-          </li>
-          <li class="figure">
-            <p class="figure__num">75<small>%</small></p>
-            <p class="figure__note">van de kennis blijft behouden</p>
-            <p class="tag">Instructievideo</p>
-          </li>
-          <li class="figure">
-            <p class="figure__num">100<small>%</small></p>
-            <p class="figure__note">zelfverzekerd starten</p>
-            <p class="tag">Wervingsvideo</p>
-          </li>
-        </ul>
-        <details class="more">
-          <summary class="more__toggle"><span class="more__closed">Meer lezen</span><span class="more__open">Minder lezen</span></summary>
-          <div class="more__body">
-            <div>
-              <h3 class="more__title">Drie herkenbare problemen</h3>
-              <ul class="more__list">
-                <li><strong>Vacatures blijven te lang openstaan.</strong> Elke week zonder de juiste kandidaat kost geld en zet druk op de rest van je team.</li>
-                <li><strong>Onboarding kost collega's te veel tijd.</strong> Nieuwe medewerkers vragen om uitleg die je beste mensen van hun werk houdt.</li>
-                <li><strong>Instructies en handleidingen worden niet gelezen.</strong> Belangrijke kennis staat wel op papier, maar bereikt in de praktijk bijna niemand.</li>
-              </ul>
-            </div>
-            <div>
-              <h3 class="more__title">Wat de cijfers betekenen</h3>
-              <ul class="more__list">
-                <li><strong>Meer sollicitaties op je vacature.</strong> Kandidaten die vooraf weten wat de functie inhoudt, solliciteren sneller en passen beter bij de rol.</li>
-                <li><strong>Minder tijd kwijt aan mondelinge uitleg.</strong> Een instructievideo legt het één keer goed uit, in plaats van dat collega's het steeds opnieuw moeten doen.</li>
-                <li><strong>Minder kennisverlies door personeelsverloop.</strong> Kennis van vertrekkende medewerkers gaat niet verloren, maar staat vast op video voor iedereen die na hen komt.</li>
-                <li><strong>Minder verloop door realistische verwachtingen.</strong> Nieuwe medewerkers weten al voor hun eerste werkdag wat ze kunnen verwachten. Dat scheelt teleurstellingen achteraf.</li>
-              </ul>
-            </div>
-          </div>
-        </details>
+<section class="band band--vlak licht aanbod" id="diensten" aria-labelledby="aanbod-kop">
+  <div class="in">
+    <h2 id="aanbod-kop">Drie soorten video, elk met een doel</h2>
+    <article class="dienst">
+      <div>
+        <h3>Wervingsvideo's</h3>
+        <p>Echt, zonder acteurs. Laat zien hoe het is om bij je te werken, met de mensen die er al rondlopen.</p>
+        <a class="pijl" href="diensten#werving">Meer over wervingsvideo's</a>
       </div>
-    </section>
+      <div class="venster"><picture>
+          <source type="image/avif" srcset="assets/img/work/dienst-werving-poster-480.avif 480w, assets/img/work/dienst-werving-poster-800.avif 800w, assets/img/work/dienst-werving-poster-1200.avif 1200w" sizes="(min-width: 768px) 58vw, 100vw">
+          <source type="image/webp" srcset="assets/img/work/dienst-werving-poster-480.webp 480w, assets/img/work/dienst-werving-poster-800.webp 800w, assets/img/work/dienst-werving-poster-1200.webp 1200w" sizes="(min-width: 768px) 58vw, 100vw">
+          <img src="assets/img/work/dienst-werving-poster.webp" alt="Beeld uit een wervingsvideo" width="1592" height="887" loading="lazy" decoding="async" style="object-position: 60% 50%">
+        </picture></div>
+    </article>
+    <article class="dienst">
+      <div>
+        <h3>Info- en instructievideo's</h3>
+        <p>Eén keer uitleggen, en daarna altijd terug te kijken. Voor onboarding, veiligheid en vaste werkwijzen.</p>
+        <a class="pijl" href="diensten#info">Meer over info- en instructievideo's</a>
+      </div>
+      <div class="venster"><picture>
+          <source type="image/avif" srcset="assets/img/work/dienst-instructie-poster-480.avif 480w, assets/img/work/dienst-instructie-poster-800.avif 800w, assets/img/work/dienst-instructie-poster-1200.avif 1200w" sizes="(min-width: 768px) 58vw, 100vw">
+          <source type="image/webp" srcset="assets/img/work/dienst-instructie-poster-480.webp 480w, assets/img/work/dienst-instructie-poster-800.webp 800w, assets/img/work/dienst-instructie-poster-1200.webp 1200w" sizes="(min-width: 768px) 58vw, 100vw">
+          <img src="assets/img/work/dienst-instructie-poster.webp" alt="Beeld uit een instructievideo" width="1595" height="891" loading="lazy" decoding="async" style="object-position: 47% 50%">
+        </picture></div>
+    </article>
+    <article class="dienst">
+      <div>
+        <h3>Recruitment advertenties</h3>
+        <p>Korte video's die opvallen op social, tussen alles wat mensen al voorbij zien komen.</p>
+        <a class="pijl" href="diensten#advertenties">Meer over recruitment advertenties</a>
+      </div>
+      <div class="venster"><picture>
+          <source type="image/avif" srcset="assets/img/work/dienst-advertenties-poster-480.avif 480w, assets/img/work/dienst-advertenties-poster-800.avif 800w, assets/img/work/dienst-advertenties-poster-1200.avif 1200w" sizes="(min-width: 768px) 58vw, 100vw">
+          <source type="image/webp" srcset="assets/img/work/dienst-advertenties-poster-480.webp 480w, assets/img/work/dienst-advertenties-poster-800.webp 800w, assets/img/work/dienst-advertenties-poster-1200.webp 1200w" sizes="(min-width: 768px) 58vw, 100vw">
+          <img src="assets/img/work/dienst-advertenties-poster.webp" alt="Beeld uit een recruitment advertentie" width="1593" height="890" loading="lazy" decoding="async">
+        </picture></div>
+    </article>
+    <p class="verder"><a class="pijl" href="diensten">Bekijk alle diensten</a></p>
+  </div>
+</section>
 
-    <!-- 05 WERK: laatste werk. In fase 3 komen hier de zwevende 3D-panelen omheen. -->
-    <section class="scene" id="werk" data-scene="Werk" aria-labelledby="werk-heading">
-      <div class="wrap">
-        <div class="scene__head scene__head--row">
-          <div>
-            <h2 id="werk-heading">Laatste werk</h2>
-            <p class="lead">Welkomstvideo voor nieuwe klanten die net zijn begonnen bij Mileway.</p>
-          </div>
-          <div class="btn-row">
-            <a class="btn btn--secondary" href="portfolio#project-05">Bekijk het project</a>
-            <a class="link" href="portfolio">Bekijk al het werk</a>
-          </div>
-        </div>
-        <div class="work-stage" data-work-stage>
-          <!-- Zwevende panelen uit het portfolio. Dit is de statische versie; op apparaten die het
-               aankunnen zet assets/js/work-3d.js er 3D-panelen voor in de plaats.
-               PLACEHOLDER: geef een paneel data-video="assets/video/paneel-1.mp4" (korte loop,
-               zonder geluid, max 1 MB) om er een bewegend videopaneel van te maken. -->
-          <ul class="float" data-float aria-hidden="true">
-            <li class="float__item float__item--a" data-float-item data-depth="-140" data-turn="16" data-focus="50 62" data-video=""><img src="assets/img/bts/bts-03-sm.webp" alt="" width="720" height="960" loading="lazy" decoding="async" style="object-position: 50% 62%"></li>
-            <li class="float__item float__item--b" data-float-item data-depth="-520" data-turn="22" data-focus="55 50" data-video=""><img src="assets/img/bts/bts-04-sm.webp" alt="" width="800" height="533" loading="lazy" decoding="async" style="object-position: 55% 50%"></li>
-            <li class="float__item float__item--c" data-float-item data-depth="-220" data-turn="-16" data-focus="50 35" data-video=""><img src="assets/img/bts/bts-06-sm.webp" alt="" width="720" height="960" loading="lazy" decoding="async" style="object-position: 50% 35%"></li>
-            <li class="float__item float__item--d" data-float-item data-depth="-420" data-turn="-22" data-focus="38 45" data-video=""><img src="assets/img/bts/bts-05-sm.webp" alt="" width="960" height="720" loading="lazy" decoding="async" style="object-position: 38% 45%"></li>
-          </ul>
-          <div class="player" data-player>
-            <!-- Webversie (1080p) en een lichtere mobiele versie (720p); het origineel staat ernaast.
-                 De poster wordt pas gezet bij afspelen (micro.js), zodat hij niet vooraf laadt. -->
-            <video preload="none" playsinline controls data-poster="assets/img/work/mileway-poster-lg.webp" aria-label="Onboardingvideo voor Mileway">
-              <source src="assets/video/mileway-onboarding-720.mp4" type="video/mp4" media="(max-width: 767px)">
-              <source src="assets/video/mileway-onboarding-web.mp4" type="video/mp4">
-            </video>
-            <picture>
-              <source type="image/avif" srcset="assets/img/work/mileway-poster-720.avif 720w, assets/img/work/mileway-poster-1280.avif 1280w" sizes="(min-width: 1024px) 70vw, 100vw">
-              <source type="image/webp" srcset="assets/img/work/mileway-poster-sm.webp 720w, assets/img/work/mileway-poster-lg.webp 1280w" sizes="(min-width: 1024px) 70vw, 100vw">
-              <img class="player__poster" src="assets/img/work/mileway-poster.jpg" alt="" width="1920" height="1080" loading="lazy" decoding="async">
-            </picture>
-            <button type="button" class="player__play" data-player-play aria-label="Speel de onboardingvideo voor Mileway af">
-              <span class="player__disc"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 3.5v17a1 1 0 0 0 1.5.9l14-8.5a1 1 0 0 0 0-1.8l-14-8.5A1 1 0 0 0 6 3.5z"/></svg></span>
-            </button>
-          </div>
-        </div>
-      </div>
-    </section>
+<section class="band werk" id="werk" aria-labelledby="werk-kop">
+  <div class="in">
+    <h2 id="werk-kop">Werk om te bekijken</h2>
+    <a class="film" href="portfolio#project-05">
+      <div class="still"><picture>
+          <source type="image/avif" srcset="assets/img/work/mileway-poster-720.avif 720w, assets/img/work/mileway-poster-1280.avif 1280w" sizes="(min-width: 1300px) 1240px, 100vw">
+          <source type="image/webp" srcset="assets/img/work/mileway-poster-sm.webp 720w, assets/img/work/mileway-poster-lg.webp 1280w" sizes="(min-width: 1300px) 1240px, 100vw">
+          <img src="assets/img/work/mileway-poster.jpg" alt="Beeld uit de onboardingvideo: presentator in een magazijn van Mileway" width="1920" height="1080" loading="lazy" decoding="async">
+        </picture><span class="speel" aria-hidden="true"><svg viewBox="0 0 87 100"><path d="M0 0 87 50 0 100z"/></svg></span></div>
+      <div class="bij"><h3>Onboardingvideo voor Mileway</h3><p>Een welkomstvideo voor nieuwe klanten die net zijn begonnen bij Mileway.</p></div>
+    </a>
+    <a class="film" href="portfolio#project-06">
+      <div class="still"><picture>
+          <source type="image/avif" srcset="assets/img/work/tess-poster-800.avif 800w, assets/img/work/tess-poster-1200.avif 1200w" sizes="(min-width: 1300px) 1240px, 100vw">
+          <source type="image/webp" srcset="assets/img/work/tess-poster-800.webp 800w, assets/img/work/tess-poster-1200.webp 1200w" sizes="(min-width: 1300px) 1240px, 100vw">
+          <img src="assets/img/work/tess-poster.webp" alt="Beeld uit de documentaire #TESSURVIVESEPSIS" width="1600" height="781" loading="lazy" decoding="async">
+        </picture><span class="speel" aria-hidden="true"><svg viewBox="0 0 87 100"><path d="M0 0 87 50 0 100z"/></svg></span></div>
+      <div class="bij"><h3>Documentaire #TESSURVIVESEPSIS</h3><p>Tess Willemse vertelt over haar herstel na sepsis en haar behandeling in Australië.</p></div>
+    </a>
+    <p><a class="pijl" href="portfolio">Bekijk al het werk</a></p>
+  </div>
+</section>
 
-    <!-- 06 WERKWIJZE: vier stappen, elk één regel -->
-    <section class="scene" id="werkwijze" data-scene="Werkwijze" aria-labelledby="werkwijze-heading">
-      <div class="wrap">
-        <div class="scene__head">
-          <h2 id="werkwijze-heading">Van kennismaking tot oplevering</h2>
-          <p class="lead">Vier stappen, met mij als vast aanspreekpunt van het eerste gesprek tot de definitieve video.</p>
-        </div>
-        <ol class="shots">
-          <li>
-            <span class="shots__num" aria-hidden="true">01</span>
-            <h3>Kennismaking</h3>
-            <p>Ik bespreek je doel, je doelgroep en de boodschap die moet landen.</p>
-          </li>
-          <li>
-            <span class="shots__num" aria-hidden="true">02</span>
-            <h3>Concept en script</h3>
-            <p>Je krijgt een concreet plan en script, geen verrassingen achteraf.</p>
-          </li>
-          <li>
-            <span class="shots__num" aria-hidden="true">03</span>
-            <h3>Opname</h3>
-            <p>Op locatie of in de studio, inclusief dronebeeld waar dat waarde toevoegt.</p>
-          </li>
-          <li>
-            <span class="shots__num" aria-hidden="true">04</span>
-            <h3>Montage en oplevering</h3>
-            <p>Je ontvangt de video in de formaten die je nodig hebt, klaar voor gebruik.</p>
-          </li>
-        </ol>
-      </div>
-    </section>
-  </main>
+<section class="podium" id="afsluiting" aria-labelledby="slot-kop">
+  <div class="scherm">
+    <div class="beeld" id="foto2"><picture>
+          <source type="image/avif" srcset="assets/img/bts/bts-05-480.avif 480w, assets/img/bts/bts-05-960.avif 960w, assets/img/bts/bts-05-1440.avif 1440w, assets/img/bts/bts-05-1920.avif 1920w" sizes="100vw">
+          <source type="image/webp" srcset="assets/img/bts/bts-05-480.webp 480w, assets/img/bts/bts-05-960.webp 960w, assets/img/bts/bts-05-1440.webp 1440w, assets/img/bts/bts-05-1920.webp 1920w" sizes="100vw">
+          <img src="assets/img/bts/bts-05.jpg" alt="" width="2000" height="1500" loading="lazy" decoding="async">
+        </picture></div>
+    <div class="doek" id="doek2"></div>
+    <div class="tekst t4">
+      <h2 class="groot" id="slot-kop">Zullen we<br>draaien?</h2>
+      <p>Plan een vrijblijvende kennismaking. <span class="los">Of oefen alvast: pak de 1 vast en draai hem rond.</span></p>
+      <div class="rij"><a class="knop" href="contact">Plan een kennismaking</a><a class="tel" href="tel:+31624623857">06 24623857</a></div>
+    </div>
+  </div>
+</section>
+</main>
 
-  <!-- AFSLUITING + FOOTER -->
-  <footer class="closing" id="afsluiting" data-scene="Contact">
-    <div class="wrap">
-      <div class="closing__cta">
-        <h2>Zie wat video voor jouw bedrijf doet</h2>
-        <p class="lead">Plan een vrijblijvende kennismaking en ontdek wat video voor jouw bedrijf kan doen.</p>
-        <div class="btn-row">
-          <a class="btn btn--primary" href="contact">Plan een kennismaking
-            <svg class="arrow" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9h12M10 4l5 5-5 5"/></svg>
-          </a>
-          <a class="btn btn--secondary" href="portfolio">Bekijk het portfolio</a>
-        </div>
-      </div>
-      <div class="closing__grid">
-        <div class="closing__brand">
-          <a class="wordmark" href="./" aria-label="ONEMANCREW, naar de homepage"><img src="assets/img/onemancrew-logo.webp" alt="ONEMANCREW" width="720" height="115"></a>
-          <p class="muted">Video die vacatures sneller vult, onboarding verlicht en kennis vasthoudt. Eenmalig gemaakt, blijvend inzetbaar.</p>
-        </div>
-        <div>
-          <p class="closing__heading">Navigatie</p>
-          <ul class="closing__list">
-            <li><a href="./">Home</a></li>
-            <li><a href="./#aanbod">Diensten</a></li>
-            <li><a href="over-ons">Over Jaimy</a></li>
-            <li><a href="portfolio">Portfolio</a></li>
-            <li><a href="contact">Contact</a></li>
-          </ul>
-        </div>
-        <div>
-          <p class="closing__heading">Contact</p>
-          <ul class="closing__list">
-            <li><a href="mailto:contact@onemancrew.nl">contact@onemancrew.nl</a></li>
-            <li><a href="tel:+31624623857">+31 6 24623857</a></li>
-            <li><span>Limmen, werkzaam in heel Nederland</span></li>
-          </ul>
-        </div>
-        <div>
-          <p class="closing__heading">Volgen</p>
-          <ul class="closing__list">
-            <li><a href="https://www.linkedin.com/company/onemancrew" target="_blank" rel="noopener noreferrer" aria-label="ONEMANCREW op LinkedIn (opent in een nieuw tabblad)">LinkedIn</a></li>
-            <li><a href="https://www.instagram.com/onemancrew.nl" target="_blank" rel="noopener noreferrer" aria-label="ONEMANCREW op Instagram (opent in een nieuw tabblad)">Instagram</a></li>
-          </ul>
-        </div>
-      </div>
-      <div class="closing__legal">
-        <p>KvK 93161301</p>
-        <p>&copy; <span data-year>2026</span> ONEMANCREW. Alle rechten voorbehouden.</p>
-        <p>Deze website is mogelijk gemaakt door <a class="text-link" href="https://brand-on.org" target="_blank" rel="noopener noreferrer">brand-on.org</a></p>
+<footer class="voet voet--los">
+  <div class="in">
+    <div class="voet__kaart">
+      <p class="slogan">Masters of creative thinking</p>
+      <div class="teken">
+        <img src="assets/img/logo/icoon.svg" alt="" width="73" height="76" loading="lazy">
+        <div><b>Jaimy van der Meer</b><span>ONEMANCREW</span></div>
+        <div class="lijn"><a href="tel:+31624623857">+31 6 24623857</a><a href="mailto:contact@onemancrew.nl">contact@onemancrew.nl</a></div>
+        <div class="volg"><a href="https://www.instagram.com/onemancrew.nl" target="_blank" rel="noopener noreferrer">Instagram<span class="onzichtbaar"> (opent in een nieuw tabblad)</span></a><a href="https://www.linkedin.com/company/onemancrew" target="_blank" rel="noopener noreferrer">LinkedIn<span class="onzichtbaar"> (opent in een nieuw tabblad)</span></a></div>
       </div>
     </div>
-  </footer>
-
-  <script type="module" src="assets/js/main.js"></script>
+    <div class="klein">
+      <nav aria-label="Voettekst">
+        <a href="diensten">Diensten</a><a href="portfolio">Portfolio</a><a href="over-ons">Over Jaimy</a><a href="contact">Contact</a>
+      </nav>
+      <p><span>KvK 93161301</span><span>&copy; <span data-jaar>2026</span> ONEMANCREW</span><a href="https://brand-on.org" target="_blank" rel="noopener noreferrer">Website: brand-on.org</a></p>
+    </div>
+  </div>
+</footer>
 </body>
 </html>

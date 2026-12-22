@@ -2,133 +2,76 @@
 <html lang="nl">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Pagina niet gevonden | ONEMANCREW</title>
   <meta name="description" content="Deze pagina bestaat niet (meer). Ga naar de homepage, bekijk het portfolio of neem contact op met ONEMANCREW.">
   <meta name="robots" content="noindex, nofollow">
-  <meta name="theme-color" content="#171717">
+  <meta name="theme-color" content="#000000">
 
-  <!-- GitHub Pages toont deze pagina bij elk onbekend adres, ook in submappen:
-       daarom staan alle paden hier absoluut (met / ervoor). -->
-  <link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/favicon-32.png">
-  <link rel="icon" type="image/png" sizes="512x512" href="/assets/icons/favicon.png">
+  <link rel="icon" href="/assets/img/logo/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/assets/icons/favicon-32.png" sizes="32x32" type="image/png">
   <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png">
-  <link rel="stylesheet" href="/assets/css/tokens.css?v=20261219a">
-  <link rel="stylesheet" href="/assets/css/base.css?v=20261219a">
-  <link rel="stylesheet" href="/assets/css/components.css?v=20261219a">
-  <link rel="stylesheet" href="/assets/css/pages.css?v=20261219a">
-  <link rel="stylesheet" href="/assets/css/flow.css?v=20261219a">
-
-  <script>
-    // Adres met een slash aan het eind (/portfolio/) of .html: stuur door naar het schone adres
-    (function () {
-      var p = location.pathname, pages = ["/portfolio", "/over-ons", "/contact"];
-      var clean = p.replace(/\.html$/, "").replace(/\/+$/, "");
-      if (clean !== p && pages.indexOf(clean) !== -1) location.replace(clean + location.search + location.hash);
-    })();
-  </script>
+  <link rel="preload" href="/assets/fonts/poppins-600.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/css/site.css?v=20261222">
+  <script type="module" src="/assets/js/site.js?v=20261222"></script>
 </head>
-<body class="flow">
-  <a class="skip-link" href="#main">Direct naar inhoud</a>
+<body>
+<a class="skip" href="#main">Direct naar inhoud</a>
 
-  <header class="nav" data-nav>
-    <div class="nav__pill">
-      <a class="wordmark" href="/" aria-label="ONEMANCREW, naar de homepage"><img src="/assets/img/onemancrew-logo.webp" alt="ONEMANCREW" width="720" height="115"></a>
-      <nav class="nav__links" aria-label="Hoofdnavigatie">
-        <ul>
-          <li><a href="/">Home</a></li>
-          <li><a href="/#aanbod">Diensten</a></li>
-          <li><a href="/over-ons">Over Jaimy</a></li>
-          <li><a href="/portfolio">Portfolio</a></li>
-          <li><a href="/contact">Contact</a></li>
-        </ul>
-      </nav>
-      <a class="btn btn--primary btn--sm nav__cta" href="/contact">Plan een kennismaking</a>
-      <button type="button" class="nav__toggle" data-menu-toggle aria-expanded="false" aria-controls="menu" aria-label="Menu openen">
-        <span></span><span></span>
-      </button>
-    </div>
-  </header>
-
-  <div class="menu" id="menu" data-menu hidden>
-    <nav aria-label="Mobiele navigatie">
-      <ul class="menu__list">
+<header class="kop">
+  <a class="kop__logo" href="/" aria-label="ONEMANCREW, naar de homepage"><img src="/assets/img/logo/logo-liggend.svg" alt="ONEMANCREW" width="198" height="35"></a>
+  <nav aria-label="Hoofdmenu">
+    <div class="menu" id="menu">
+      <ul class="menu__links">
         <li><a href="/">Home</a></li>
-        <li><a href="/#aanbod">Diensten</a></li>
-        <li><a href="/over-ons">Over Jaimy</a></li>
+        <li><a href="/diensten">Diensten</a></li>
         <li><a href="/portfolio">Portfolio</a></li>
+        <li><a href="/over-ons">Over Jaimy</a></li>
         <li><a href="/contact">Contact</a></li>
       </ul>
-    </nav>
-    <div class="menu__foot">
-      <a class="btn btn--primary" href="/contact">Plan een kennismaking</a>
-      <a class="menu__contact" href="tel:+31624623857">+31 6 24623857</a>
-      <a class="menu__contact" href="mailto:contact@onemancrew.nl">contact@onemancrew.nl</a>
+      <div class="menu__contact">
+        <a href="tel:+31624623857">+31 6 24623857</a>
+        <a href="mailto:contact@onemancrew.nl">contact@onemancrew.nl</a>
+      </div>
+    </div>
+    <a class="knop" href="/contact">Kennismaken</a>
+    <button class="menuknop" type="button" data-menuknop aria-controls="menu" aria-expanded="false" aria-label="Menu openen"><i></i><i></i></button>
+  </nav>
+</header>
+
+<main id="main">
+<section class="paginakop band--vlak" aria-labelledby="pagina-kop">
+  <div class="in">
+    <p class="label">Foutmelding 404</p>
+    <h1 id="pagina-kop">Deze pagina bestaat niet</h1>
+    <p class="lead">Misschien is de link verouderd of zit er een typfout in het adres. Kies hieronder waar je verder wilt.</p>
+    <div class="rij">
+      <a class="knop" href="/">Naar de homepage</a>
+      <a class="pijl" href="/portfolio">Bekijk het portfolio</a>
+      <a class="pijl" href="/contact">Neem contact op</a>
     </div>
   </div>
+</section>
+</main>
 
-  <div class="take-bg" aria-hidden="true"></div>
-  <main id="main">
-    <section class="section contact" id="top" aria-labelledby="notfound-heading">
-      <div class="wrap">
-        <div class="contact__intro">
-          <div>
-            <p class="eyebrow">Foutmelding 404</p>
-            <h1 id="notfound-heading">Deze pagina bestaat niet</h1>
-          </div>
-          <p class="lead">Misschien is de link verouderd of zit er een typfout in het adres. Kies hieronder waar je verder wilt.</p>
-          <div class="btn-row">
-            <a class="btn btn--primary" href="/">Naar de homepage</a>
-            <a class="btn btn--secondary" href="/portfolio">Bekijk het portfolio</a>
-            <a class="btn btn--secondary" href="/contact">Neem contact op</a>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <!-- AFSLUITING + FOOTER -->
-  <footer class="closing closing--plain" id="afsluiting">
-    <div class="wrap">
-      <div class="closing__grid">
-        <div class="closing__brand">
-          <a class="wordmark" href="/" aria-label="ONEMANCREW, naar de homepage"><img src="/assets/img/onemancrew-logo.webp" alt="ONEMANCREW" width="720" height="115"></a>
-          <p class="muted">Video die vacatures sneller vult, onboarding verlicht en kennis vasthoudt. Eenmalig gemaakt, blijvend inzetbaar.</p>
-        </div>
-        <div>
-          <p class="closing__heading">Navigatie</p>
-          <ul class="closing__list">
-            <li><a href="/">Home</a></li>
-            <li><a href="/#aanbod">Diensten</a></li>
-            <li><a href="/over-ons">Over Jaimy</a></li>
-            <li><a href="/portfolio">Portfolio</a></li>
-            <li><a href="/contact">Contact</a></li>
-          </ul>
-        </div>
-        <div>
-          <p class="closing__heading">Contact</p>
-          <ul class="closing__list">
-            <li><a href="mailto:contact@onemancrew.nl">contact@onemancrew.nl</a></li>
-            <li><a href="tel:+31624623857">+31 6 24623857</a></li>
-            <li><span>Limmen, werkzaam in heel Nederland</span></li>
-          </ul>
-        </div>
-        <div>
-          <p class="closing__heading">Volgen</p>
-          <ul class="closing__list">
-            <li><a href="https://www.linkedin.com/company/onemancrew" target="_blank" rel="noopener noreferrer" aria-label="ONEMANCREW op LinkedIn (opent in een nieuw tabblad)">LinkedIn</a></li>
-            <li><a href="https://www.instagram.com/onemancrew.nl" target="_blank" rel="noopener noreferrer" aria-label="ONEMANCREW op Instagram (opent in een nieuw tabblad)">Instagram</a></li>
-          </ul>
-        </div>
-      </div>
-      <div class="closing__legal">
-        <p>KvK 93161301</p>
-        <p>&copy; <span data-year>2026</span> ONEMANCREW. Alle rechten voorbehouden.</p>
-        <p>Deze website is mogelijk gemaakt door <a class="text-link" href="https://brand-on.org" target="_blank" rel="noopener noreferrer">brand-on.org</a></p>
+<footer class="voet">
+  <div class="in">
+    <div class="voet__kaart">
+      <p class="slogan">Masters of creative thinking</p>
+      <div class="teken">
+        <img src="/assets/img/logo/icoon.svg" alt="" width="73" height="76" loading="lazy">
+        <div><b>Jaimy van der Meer</b><span>ONEMANCREW</span></div>
+        <div class="lijn"><a href="tel:+31624623857">+31 6 24623857</a><a href="mailto:contact@onemancrew.nl">contact@onemancrew.nl</a></div>
+        <div class="volg"><a href="https://www.instagram.com/onemancrew.nl" target="_blank" rel="noopener noreferrer">Instagram<span class="onzichtbaar"> (opent in een nieuw tabblad)</span></a><a href="https://www.linkedin.com/company/onemancrew" target="_blank" rel="noopener noreferrer">LinkedIn<span class="onzichtbaar"> (opent in een nieuw tabblad)</span></a></div>
       </div>
     </div>
-  </footer>
-
-  <script type="module" src="/assets/js/main.js"></script>
+    <div class="klein">
+      <nav aria-label="Voettekst">
+        <a href="/diensten">Diensten</a><a href="/portfolio">Portfolio</a><a href="/over-ons">Over Jaimy</a><a href="/contact">Contact</a>
+      </nav>
+      <p><span>KvK 93161301</span><span>&copy; <span data-jaar>2026</span> ONEMANCREW</span><a href="https://brand-on.org" target="_blank" rel="noopener noreferrer">Website: brand-on.org</a></p>
+    </div>
+  </div>
+</footer>
 </body>
 </html>

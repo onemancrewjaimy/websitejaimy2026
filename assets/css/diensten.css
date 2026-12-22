@@ -1,0 +1,25 @@
+/* ONEMANCREW, Diensten: per dienst voor wie, wat je krijgt, een voorbeeldvideo en een knop */
+.sprong { display: flex; flex-wrap: wrap; gap: var(--s1); margin-top: var(--s1); }
+.sprong a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 var(--s2); border: 1px solid var(--lijn); border-radius: 99px; font-size: 15px; font-weight: 500; text-decoration: none; }
+.sprong a:hover { border-color: var(--oranje); }
+
+.dienstblok .in { display: grid; gap: var(--s4); grid-template-areas: 'tekst' 'speler' 'knop'; }
+.dienstblok__tekst { grid-area: tekst; }
+.dienstblok .speler { grid-area: speler; }
+.dienstblok__knop { grid-area: knop; }
+.dienstblok__tekst { display: grid; gap: var(--s3); justify-items: start; }
+.dienstblok__delen { display: grid; gap: var(--s3); margin-block: var(--s1); }
+.dienstblok h3 { font-size: 18px; letter-spacing: -.01em; color: var(--oranje); font-weight: 500; }
+.dienstblok__delen p { margin-top: var(--s1); color: var(--grijs); }
+.vinkjes { display: grid; gap: var(--s1); margin-top: var(--s1); color: var(--grijs); }
+.vinkjes li { position: relative; padding-left: var(--s3); }
+.vinkjes li::before { content: ""; position: absolute; left: 0; top: .6em; width: 8px; height: 10px; background: var(--oranje); clip-path: polygon(0 0, 100% 50%, 0 100%); }
+.dienstblok .speler { aspect-ratio: 16 / 9; }
+@media (min-width: 1024px) {
+  /* om en om: tekst links, dan video links */
+  .dienstblok .in { grid-template-columns: 5fr 6fr; grid-template-areas: 'tekst speler' 'knop speler'; gap: var(--s4) var(--s7); align-items: center; }
+  .dienstblok:nth-of-type(odd) .in { grid-template-columns: 6fr 5fr; grid-template-areas: 'speler tekst' 'speler knop'; }
+  .dienstblok__tekst { align-self: end; }
+  .dienstblok__knop { align-self: start; }
+}
+.werkwijze .kopje { max-width: 720px; }

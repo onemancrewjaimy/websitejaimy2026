@@ -2,41 +2,37 @@
 <html lang="nl">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Contact | ONEMANCREW</title>
-  <meta name="description" content="Plan een vrijblijvende kennismaking met ONEMANCREW. Bel, mail of vul het formulier in en je hoort binnen 1 werkdag van mij. Neem vandaag contact op.">
-  <meta name="theme-color" content="#171717">
+  <meta name="description" content="Plan een vrijblijvende kennismaking met ONEMANCREW. Bel, mail of vul het formulier in en je hoort binnen 1 werkdag van mij.">
+  <meta name="theme-color" content="#000000">
   <link rel="canonical" href="https://onemancrew.nl/contact">
 
   <meta property="og:type" content="website">
   <meta property="og:title" content="Contact | ONEMANCREW">
   <meta property="og:description" content="Plan een vrijblijvende kennismaking met ONEMANCREW. Je hoort binnen 1 werkdag van mij.">
   <meta property="og:url" content="https://onemancrew.nl/contact">
-  <meta property="og:image" content="https://onemancrew.nl/assets/img/og-image.jpg">
+  <meta property="og:image" content="https://onemancrew.nl/assets/img/deel/onemancrew.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="ONEMANCREW, videoproductie voor werving, onboarding en instructie">
+  <meta property="og:image:alt" content="ONEMANCREW, video die vacatures vult">
   <meta property="og:locale" content="nl_NL">
   <meta property="og:site_name" content="ONEMANCREW">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Contact | ONEMANCREW">
   <meta name="twitter:description" content="Plan een vrijblijvende kennismaking met ONEMANCREW. Je hoort binnen 1 werkdag van mij.">
-  <meta name="twitter:image" content="https://onemancrew.nl/assets/img/og-image.jpg">
-  <meta name="twitter:image:alt" content="ONEMANCREW, videoproductie voor werving, onboarding en instructie">
+  <meta name="twitter:image" content="https://onemancrew.nl/assets/img/deel/onemancrew.jpg">
+  <meta name="twitter:image:alt" content="ONEMANCREW, video die vacatures vult">
 
-  <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32.png">
-  <link rel="icon" type="image/png" sizes="512x512" href="assets/icons/favicon.png">
+  <link rel="icon" href="assets/img/logo/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/icons/favicon-32.png" sizes="32x32" type="image/png">
   <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
   <link rel="preload" href="assets/fonts/poppins-600.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="assets/fonts/poppins-400.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/css/tokens.css?v=20261219a">
-  <link rel="stylesheet" href="assets/css/base.css?v=20261219a">
-  <link rel="stylesheet" href="assets/css/components.css?v=20261219a">
-  <link rel="stylesheet" href="assets/css/pages.css?v=20261219a">
-  <link rel="stylesheet" href="assets/css/flow.css?v=20261219a">
+  <link rel="stylesheet" href="assets/css/site.css?v=20261222">
+  <link rel="stylesheet" href="assets/css/contact.css?v=20261222">
+  <script type="module" src="assets/js/site.js?v=20261222"></script>
 
-  <!-- Structured data (schema.org). Het Organization-blok is op elke pagina gelijk:
-       pas het overal tegelijk aan. -->
+  <!-- Structured data (schema.org). Het Organization-blok is op elke pagina gelijk: pas het overal tegelijk aan. -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -52,11 +48,11 @@
         "description": "ONEMANCREW maakt wervingsvideo's, info- en instructievideo's en recruitment advertenties voor bedrijven in heel Nederland.",
         "logo": {
           "@type": "ImageObject",
-          "url": "https://onemancrew.nl/assets/img/onemancrew.png",
-          "width": 1920,
-          "height": 1080
+          "url": "https://onemancrew.nl/assets/img/logo/icoon.png",
+          "width": 1933,
+          "height": 2000
         },
-        "image": "https://onemancrew.nl/assets/img/og-image.jpg",
+        "image": "https://onemancrew.nl/assets/img/deel/onemancrew.jpg",
         "telephone": "+31624623857",
         "email": "contact@onemancrew.nl",
         "address": {
@@ -121,187 +117,132 @@
   }
   </script>
 </head>
-<body class="flow">
-  <a class="skip-link" href="#main">Direct naar inhoud</a>
+<body>
+<a class="skip" href="#main">Direct naar inhoud</a>
 
-  <header class="nav" data-nav>
-    <div class="nav__pill">
-      <a class="wordmark" href="./" aria-label="ONEMANCREW, naar de homepage"><img src="assets/img/onemancrew-logo.webp" alt="ONEMANCREW" width="720" height="115"></a>
-      <nav class="nav__links" aria-label="Hoofdnavigatie">
-        <ul>
-          <li><a href="./">Home</a></li>
-          <li><a href="./#aanbod">Diensten</a></li>
-          <li><a href="over-ons">Over Jaimy</a></li>
-          <li><a href="portfolio">Portfolio</a></li>
-          <li><a href="contact" aria-current="page">Contact</a></li>
-        </ul>
-      </nav>
-      <a class="btn btn--primary btn--sm nav__cta" href="contact">Plan een kennismaking</a>
-      <button type="button" class="nav__toggle" data-menu-toggle aria-expanded="false" aria-controls="menu" aria-label="Menu openen">
-        <span></span><span></span>
-      </button>
-    </div>
-  </header>
-
-  <div class="menu" id="menu" data-menu hidden>
-    <nav aria-label="Mobiele navigatie">
-      <ul class="menu__list">
+<header class="kop">
+  <a class="kop__logo" href="./" aria-label="ONEMANCREW, naar de homepage"><img src="assets/img/logo/logo-liggend.svg" alt="ONEMANCREW" width="198" height="35"></a>
+  <nav aria-label="Hoofdmenu">
+    <div class="menu" id="menu">
+      <ul class="menu__links">
         <li><a href="./">Home</a></li>
-        <li><a href="./#aanbod">Diensten</a></li>
-        <li><a href="over-ons">Over Jaimy</a></li>
+        <li><a href="diensten">Diensten</a></li>
         <li><a href="portfolio">Portfolio</a></li>
+        <li><a href="over-ons">Over Jaimy</a></li>
         <li><a href="contact" aria-current="page">Contact</a></li>
       </ul>
-    </nav>
-    <div class="menu__foot">
-      <a class="btn btn--primary" href="contact">Plan een kennismaking</a>
-      <a class="menu__contact" href="tel:+31624623857">+31 6 24623857</a>
-      <a class="menu__contact" href="mailto:contact@onemancrew.nl">contact@onemancrew.nl</a>
+      <div class="menu__contact">
+        <a href="tel:+31624623857">+31 6 24623857</a>
+        <a href="mailto:contact@onemancrew.nl">contact@onemancrew.nl</a>
+      </div>
+    </div>
+    <a class="knop" href="contact">Kennismaken</a>
+    <button class="menuknop" type="button" data-menuknop aria-controls="menu" aria-expanded="false" aria-label="Menu openen"><i></i><i></i></button>
+  </nav>
+</header>
+
+<main id="main">
+<section class="paginakop" aria-labelledby="pagina-kop">
+  <div class="in">
+    <p class="label">Contact</p>
+    <h1 id="pagina-kop">Laten we kennismaken</h1>
+    <p class="lead">Bel of mail me direct, of vertel hieronder kort waar je hulp bij zoekt. Je hoort binnen 1 werkdag van mij.</p>
+    <ul class="direct">
+      <li><a href="tel:+31624623857"><span class="label">Bellen</span><span class="direct__waarde">06 24623857</span></a></li>
+      <li><a href="mailto:contact@onemancrew.nl"><span class="label">Mailen</span><span class="direct__waarde">contact@onemancrew.nl</span></a></li>
+    </ul>
+  </div>
+</section>
+
+<section class="band contact" id="formulier" aria-labelledby="formulier-kop">
+  <div class="in">
+    <div class="contact__form">
+      <h2 id="formulier-kop" class="onzichtbaar">Contactformulier</h2>
+      <!-- Het formulier verstuurt de aanvraag direct via Web3Forms (data-endpoint).
+           De toegangssleutel staat in het verborgen veld access_key. Zolang dat veld
+           leeg is, opent als noodoplossing het e-mailprogramma van de bezoeker. -->
+      <form class="formulier kaart" data-contact-form data-endpoint="https://api.web3forms.com/submit" action="mailto:contact@onemancrew.nl" method="post" enctype="text/plain">
+        <!-- WEB3FORMS: toegangssleutel (access key) van web3forms.com; mag openbaar zijn -->
+        <input type="hidden" name="access_key" value="c36d3f33-48b7-4d54-b849-a5e7c8aebf29">
+        <!-- Valkuil voor spamrobots: mensen zien dit veld niet en laten het leeg -->
+        <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true" style="display: none">
+        <div class="form__row">
+          <div class="field">
+            <label for="contact-name">Naam</label>
+            <input type="text" id="contact-name" name="name" required autocomplete="name" aria-describedby="error-name">
+            <p class="field__error" id="error-name" data-error-for="name" hidden></p>
+          </div>
+          <div class="field">
+            <label for="contact-company">Bedrijfsnaam <span class="field__opt">(optioneel)</span></label>
+            <input type="text" id="contact-company" name="company" autocomplete="organization">
+          </div>
+        </div>
+        <div class="form__row">
+          <div class="field">
+            <label for="contact-email">E-mailadres</label>
+            <input type="email" id="contact-email" name="email" required autocomplete="email" aria-describedby="error-email">
+            <p class="field__error" id="error-email" data-error-for="email" hidden></p>
+          </div>
+          <div class="field">
+            <label for="contact-phone">Telefoonnummer <span class="field__opt">(optioneel)</span></label>
+            <input type="tel" id="contact-phone" name="phone" autocomplete="tel" aria-describedby="error-phone">
+            <p class="field__error" id="error-phone" data-error-for="phone" hidden></p>
+          </div>
+        </div>
+        <div class="field">
+          <label for="contact-video-type">Type video</label>
+          <select id="contact-video-type" name="videoType" required aria-describedby="error-videoType">
+            <option value="" selected disabled>Kies een type</option>
+            <option value="werving">Wervingsvideo</option>
+            <option value="info">Info- of instructievideo</option>
+            <option value="advertentie">Recruitment advertentie</option>
+            <option value="anders">Nog niet zeker</option>
+          </select>
+          <p class="field__error" id="error-videoType" data-error-for="videoType" hidden></p>
+        </div>
+        <div class="field">
+          <label for="contact-message">Toelichting</label>
+          <textarea id="contact-message" name="message" required rows="5" aria-describedby="error-message"></textarea>
+          <p class="field__error" id="error-message" data-error-for="message" hidden></p>
+        </div>
+        <div class="form__foot">
+          <button type="submit" class="knop">Verstuur je aanvraag</button>
+          <p class="form__status" role="status" data-form-status></p>
+          <p class="form__hint">Ik reageer binnen 1 werkdag. Eerst nog wat werk zien? <a href="portfolio">Bekijk het portfolio</a></p>
+        </div>
+            </form>
+    </div>
+    <aside class="contact__info" aria-labelledby="zo-kop">
+      <h2 id="zo-kop">Zo werkt het</h2>
+      <p>Na mijn reactie plan ik een vrijblijvende kennismaking, telefonisch of op locatie, om je vraag en je doel helder te krijgen. Geen verplichtingen, gewoon een goed gesprek.</p>
+      <dl class="gegevens">
+        <div><dt>Werkgebied</dt><dd>Limmen, Noord-Holland, actief in heel Nederland</dd></div>
+        <div><dt>Social media</dt><dd><a href="https://www.linkedin.com/company/onemancrew" target="_blank" rel="noopener noreferrer">LinkedIn</a> en <a href="https://www.instagram.com/onemancrew.nl" target="_blank" rel="noopener noreferrer">Instagram</a></dd></div>
+        <div><dt>KvK</dt><dd>93161301</dd></div>
+      </dl>
+    </aside>
+  </div>
+</section>
+</main>
+
+<footer class="voet">
+  <div class="in">
+    <div class="voet__kaart">
+      <p class="slogan">Masters of creative thinking</p>
+      <div class="teken">
+        <img src="assets/img/logo/icoon.svg" alt="" width="73" height="76" loading="lazy">
+        <div><b>Jaimy van der Meer</b><span>ONEMANCREW</span></div>
+        <div class="lijn"><a href="tel:+31624623857">+31 6 24623857</a><a href="mailto:contact@onemancrew.nl">contact@onemancrew.nl</a></div>
+        <div class="volg"><a href="https://www.instagram.com/onemancrew.nl" target="_blank" rel="noopener noreferrer">Instagram<span class="onzichtbaar"> (opent in een nieuw tabblad)</span></a><a href="https://www.linkedin.com/company/onemancrew" target="_blank" rel="noopener noreferrer">LinkedIn<span class="onzichtbaar"> (opent in een nieuw tabblad)</span></a></div>
+      </div>
+    </div>
+    <div class="klein">
+      <nav aria-label="Voettekst">
+        <a href="diensten">Diensten</a><a href="portfolio">Portfolio</a><a href="over-ons">Over Jaimy</a><a href="contact">Contact</a>
+      </nav>
+      <p><span>KvK 93161301</span><span>&copy; <span data-jaar>2026</span> ONEMANCREW</span><a href="https://brand-on.org" target="_blank" rel="noopener noreferrer">Website: brand-on.org</a></p>
     </div>
   </div>
-
-  <div class="take-bg" aria-hidden="true"></div>
-  <main id="main">
-    <!-- CONTACT -->
-    <section class="section contact" id="top" aria-labelledby="contact-heading">
-      <div class="wrap">
-        <div class="contact__grid">
-          <div class="contact__intro">
-            <div>
-              <p class="eyebrow">Contact</p>
-              <h1 id="contact-heading">Laten we kennismaken</h1>
-            </div>
-            <p class="lead">Vertel kort waar je hulp bij zoekt. Je hoort binnen 1 werkdag van mij, met een vrijblijvend voorstel voor een kennismaking.</p>
-            <div class="contact__how">
-              <h2>Zo werkt het</h2>
-              <p>Na mijn reactie plan ik een vrijblijvende kennismaking, telefonisch of op locatie, om je vraag en je doel helder te krijgen. Geen verplichtingen, gewoon een goed gesprek.</p>
-            </div>
-            <dl class="contact__list">
-              <div>
-                <dt>E-mail</dt>
-                <dd><a class="text-link" href="mailto:contact@onemancrew.nl">contact@onemancrew.nl</a></dd>
-              </div>
-              <div>
-                <dt>Telefoon</dt>
-                <dd><a class="text-link" href="tel:+31624623857">+31 6 24623857</a></dd>
-              </div>
-              <div>
-                <dt>Werkgebied</dt>
-                <dd>Limmen, Noord-Holland, actief in heel Nederland</dd>
-              </div>
-              <div>
-                <dt>Social media</dt>
-                <dd><a class="text-link" href="https://www.linkedin.com/company/onemancrew" target="_blank" rel="noopener noreferrer">LinkedIn</a> en <a class="text-link" href="https://www.instagram.com/onemancrew.nl" target="_blank" rel="noopener noreferrer">Instagram</a></dd>
-              </div>
-              <div>
-                <dt>KvK</dt>
-                <dd>93161301</dd>
-              </div>
-            </dl>
-          </div>
-
-          <div class="contact__form">
-            <!-- Het formulier verstuurt de aanvraag direct via Web3Forms (data-endpoint).
-                 De toegangssleutel staat in het verborgen veld access_key. Zolang dat veld
-                 leeg is, opent als noodoplossing het e-mailprogramma van de bezoeker. -->
-            <form class="glass form" data-contact-form data-endpoint="https://api.web3forms.com/submit" action="mailto:contact@onemancrew.nl" method="post" enctype="text/plain">
-              <!-- WEB3FORMS: toegangssleutel (access key) van web3forms.com; mag openbaar zijn -->
-              <input type="hidden" name="access_key" value="c36d3f33-48b7-4d54-b849-a5e7c8aebf29">
-              <!-- Valkuil voor spamrobots: mensen zien dit veld niet en laten het leeg -->
-              <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true" style="display: none">
-              <div class="form__row">
-                <div class="field">
-                  <label for="contact-name">Naam</label>
-                  <input type="text" id="contact-name" name="name" required autocomplete="name" aria-describedby="error-name">
-                  <p class="field__error" id="error-name" data-error-for="name" hidden></p>
-                </div>
-                <div class="field">
-                  <label for="contact-company">Bedrijfsnaam <span class="field__opt">(optioneel)</span></label>
-                  <input type="text" id="contact-company" name="company" autocomplete="organization">
-                </div>
-              </div>
-              <div class="form__row">
-                <div class="field">
-                  <label for="contact-email">E-mailadres</label>
-                  <input type="email" id="contact-email" name="email" required autocomplete="email" aria-describedby="error-email">
-                  <p class="field__error" id="error-email" data-error-for="email" hidden></p>
-                </div>
-                <div class="field">
-                  <label for="contact-phone">Telefoonnummer <span class="field__opt">(optioneel)</span></label>
-                  <input type="tel" id="contact-phone" name="phone" autocomplete="tel" aria-describedby="error-phone">
-                  <p class="field__error" id="error-phone" data-error-for="phone" hidden></p>
-                </div>
-              </div>
-              <div class="field">
-                <label for="contact-video-type">Type video</label>
-                <select id="contact-video-type" name="videoType" required aria-describedby="error-videoType">
-                  <option value="" selected disabled>Kies een type</option>
-                  <option value="werving">Wervingsvideo</option>
-                  <option value="info">Info- of instructievideo</option>
-                  <option value="advertentie">Recruitment advertentie</option>
-                  <option value="anders">Nog niet zeker</option>
-                </select>
-                <p class="field__error" id="error-videoType" data-error-for="videoType" hidden></p>
-              </div>
-              <div class="field">
-                <label for="contact-message">Toelichting</label>
-                <textarea id="contact-message" name="message" required rows="5" aria-describedby="error-message"></textarea>
-                <p class="field__error" id="error-message" data-error-for="message" hidden></p>
-              </div>
-              <div class="form__foot">
-                <button type="submit" class="btn btn--primary">Verstuur je aanvraag</button>
-                <p class="form__status" role="status" data-form-status></p>
-                <p class="form__hint">Ik reageer binnen 1 werkdag. Eerst nog wat werk zien? <a class="text-link" href="portfolio">Bekijk het portfolio</a></p>
-              </div>
-            </form>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <!-- AFSLUITING + FOOTER -->
-  <footer class="closing closing--plain" id="afsluiting">
-    <div class="wrap">
-      <div class="closing__grid">
-        <div class="closing__brand">
-          <a class="wordmark" href="./" aria-label="ONEMANCREW, naar de homepage"><img src="assets/img/onemancrew-logo.webp" alt="ONEMANCREW" width="720" height="115"></a>
-          <p class="muted">Video die vacatures sneller vult, onboarding verlicht en kennis vasthoudt. Eenmalig gemaakt, blijvend inzetbaar.</p>
-        </div>
-        <div>
-          <p class="closing__heading">Navigatie</p>
-          <ul class="closing__list">
-            <li><a href="./">Home</a></li>
-            <li><a href="./#aanbod">Diensten</a></li>
-            <li><a href="over-ons">Over Jaimy</a></li>
-            <li><a href="portfolio">Portfolio</a></li>
-            <li><a href="contact">Contact</a></li>
-          </ul>
-        </div>
-        <div>
-          <p class="closing__heading">Contact</p>
-          <ul class="closing__list">
-            <li><a href="mailto:contact@onemancrew.nl">contact@onemancrew.nl</a></li>
-            <li><a href="tel:+31624623857">+31 6 24623857</a></li>
-            <li><span>Limmen, werkzaam in heel Nederland</span></li>
-          </ul>
-        </div>
-        <div>
-          <p class="closing__heading">Volgen</p>
-          <ul class="closing__list">
-            <li><a href="https://www.linkedin.com/company/onemancrew" target="_blank" rel="noopener noreferrer" aria-label="ONEMANCREW op LinkedIn (opent in een nieuw tabblad)">LinkedIn</a></li>
-            <li><a href="https://www.instagram.com/onemancrew.nl" target="_blank" rel="noopener noreferrer" aria-label="ONEMANCREW op Instagram (opent in een nieuw tabblad)">Instagram</a></li>
-          </ul>
-        </div>
-      </div>
-      <div class="closing__legal">
-        <p>KvK 93161301</p>
-        <p>&copy; <span data-year>2026</span> ONEMANCREW. Alle rechten voorbehouden.</p>
-        <p>Deze website is mogelijk gemaakt door <a class="text-link" href="https://brand-on.org" target="_blank" rel="noopener noreferrer">brand-on.org</a></p>
-      </div>
-    </div>
-  </footer>
-
-  <script type="module" src="assets/js/main.js"></script>
+</footer>
 </body>
 </html>

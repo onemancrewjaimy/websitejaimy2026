@@ -1,0 +1,37 @@
+/* ONEMANCREW, Contact: telefoon en e-mail groot bovenaan, daarna het formulier */
+.direct { display: grid; gap: var(--s2); margin-top: var(--s2); }
+.direct a { display: grid; gap: 0; padding: var(--s2) var(--s3); border: 1px solid var(--lijn); border-radius: var(--rond); background: var(--grafiet); text-decoration: none; transition: border-color .2s; }
+.direct a:hover { border-color: var(--oranje); }
+.direct__waarde { font-size: clamp(22px, 6.2vw, 40px); font-weight: 600; letter-spacing: -.03em; line-height: 1.3; overflow-wrap: anywhere; }
+@media (min-width: 900px) { .direct { grid-template-columns: auto auto; justify-content: start; gap: var(--s3); } .direct a { padding: var(--s3) var(--s4); } }
+
+.contact .in { display: grid; gap: var(--s6); }
+.contact__info { display: grid; gap: var(--s3); align-content: start; }
+.contact__info h2 { font-size: clamp(28px, 3vw, 40px); }
+.contact__info > p { color: var(--grijs); }
+.gegevens { display: grid; gap: var(--s2); }
+.gegevens dt { font-weight: 500; }
+.gegevens dd { color: var(--grijs); }
+.gegevens a { display: inline-flex; align-items: center; min-height: 44px; text-decoration-color: var(--oranje); text-decoration-thickness: 2px; text-underline-offset: 6px; }
+@media (min-width: 1024px) { .contact .in { grid-template-columns: 7fr 4fr; gap: var(--s7); } }
+
+/* Formulier */
+.formulier { display: grid; gap: var(--s3); }
+.form__row { display: grid; gap: var(--s3); }
+@media (min-width: 640px) { .form__row { grid-template-columns: 1fr 1fr; } }
+.field { display: grid; gap: var(--s1); }
+.field label { font-size: 16px; font-weight: 500; }
+.field__opt { color: var(--grijs); font-weight: 400; }
+.field input, .field select, .field textarea { width: 100%; min-height: 48px; padding: 12px var(--s2); border: 1px solid rgb(242 239 234 / .24); border-radius: 12px; background: var(--zwart); color: var(--wit); font: inherit; font-size: 16px; line-height: 1.5; }
+.field textarea { min-height: 160px; resize: vertical; }
+.field select { appearance: none; padding-right: var(--s5); background-image: linear-gradient(45deg, #0000 50%, var(--oranje) 50%), linear-gradient(135deg, var(--oranje) 50%, #0000 50%); background-position: calc(100% - 22px) 50%, calc(100% - 16px) 50%; background-size: 6px 6px; background-repeat: no-repeat; }
+.field select option { background: var(--grafiet); color: var(--wit); }
+.field :is(input, select, textarea):focus-visible { outline: 3px solid var(--oranje); outline-offset: 2px; border-color: var(--oranje); }
+.field [aria-invalid="true"] { border-color: #ff9d8a; }
+.field__error { color: #ff9d8a; font-size: 16px; }
+.form__foot { display: grid; gap: var(--s2); justify-items: start; margin-top: var(--s1); }
+.form__status:empty { display: none; }
+.form__status { font-weight: 500; }
+.form__status[data-state="error"] { color: #ff9d8a; }
+.form__hint { color: var(--grijs); font-size: 16px; }
+.form__hint a { text-decoration-color: var(--oranje); text-decoration-thickness: 2px; text-underline-offset: 6px; }
