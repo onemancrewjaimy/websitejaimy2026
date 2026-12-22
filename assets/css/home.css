@@ -17,16 +17,19 @@
 .beeld::after { content: ""; position: absolute; inset: 0; background: linear-gradient(#0000 35%, #000b 88%); }
 .doek { position: absolute; inset: 0; z-index: 2; pointer-events: none; }
 .doek canvas { display: block; width: 100%; height: 100%; }
-.doek > img { position: absolute; width: auto; height: 36%; left: 50%; top: 14%; transform: translateX(-50%); filter: drop-shadow(0 0 56px rgb(208 115 53 / .3)); }
+.doek > img { position: absolute; width: auto; height: 36%; left: 50%; top: 14%; transform: translateX(-50%); }
+/* zachte oranje gloed achter het stilstaande logo; het canvas dekt hem af zodra het 3D-logo draait */
+#doek1 { background: radial-gradient(circle at 50% 32%, rgb(208 115 53 / .2), #0000 42%); }
+@media (min-width: 768px) and (min-aspect-ratio: 1/1) { #doek1 { background: radial-gradient(circle at 68% 50%, rgb(208 115 53 / .2), #0000 32%); } }
 
 .tekst { position: absolute; z-index: 3; left: max(var(--rand), calc(50vw - 620px)); right: var(--rand); }
 .groot { font-size: clamp(46px, 7.6vw, 120px); line-height: 1; letter-spacing: -.045em; font-weight: 600; }
 .tekst p:not(.groot) { color: var(--grijs); max-width: 34ch; margin-top: var(--s2); font-size: clamp(16px, 1.35vw, 20px); }
 .t1, .t2, .t4 { bottom: var(--s7); }
 .t4 { bottom: var(--s5); }
-.live .t2, .live .t4 { opacity: 0; visibility: hidden; }
+.live .t2, .live .t4, .live #kop1 { opacity: 0; visibility: hidden; }
 
-.hint { position: absolute; z-index: 3; left: max(var(--rand), calc(50vw - 620px)); bottom: var(--s4); display: flex; align-items: center; gap: 12px; font-size: 15px; color: var(--grijs); }
+.hint { position: absolute; z-index: 3; left: max(var(--rand), calc(50vw - 620px)); bottom: var(--s4); display: flex; align-items: center; gap: 12px; font-size: 16px; color: var(--grijs); }
 .hint svg { width: 14px; height: 14px; fill: var(--oranje); transform: rotate(90deg); }
 .reelkop { position: absolute; z-index: 1; left: max(var(--rand), calc(50vw - 620px)); right: var(--rand); bottom: var(--s6); }
 .reelkop .knop { margin-top: var(--s4); }
@@ -45,6 +48,7 @@
 
 /* Stilstaand (geen WebGL of minder beweging): één scherm met de 1, en de showreel als gewone speler */
 html:not(.live) :is(.t2, .hint, #foto1, #kop1, .los) { display: none; }
+.live:not(.draait) #foto1 { display: none; }   /* poster en showreel pas laden als het 3D-logo draait */
 html:not(.live) #intro .scherm { min-height: 560px; }
 .live .reel-los { display: none; }
 .reel-los .in { display: grid; gap: var(--s4); justify-items: start; }

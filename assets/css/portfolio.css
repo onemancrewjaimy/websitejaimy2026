@@ -1,11 +1,11 @@
 /* ONEMANCREW, Portfolio: filters en projecten. Op mobiel één kolom met grote beelden. */
 .filters { display: flex; flex-wrap: wrap; gap: var(--s1); margin-top: var(--s1); }
-.filter { display: inline-flex; align-items: center; min-height: 44px; padding: 0 var(--s3); border: 1px solid var(--lijn); border-radius: 99px; background: none; font-size: 15px; font-weight: 500; cursor: pointer; }
+.filter { display: inline-flex; align-items: center; min-height: 44px; padding: 0 var(--s3); border: 1px solid var(--lijn); border-radius: 99px; background: none; font-size: 16px; font-weight: 500; cursor: pointer; }
 .filter:hover { border-color: var(--oranje); }
 .filter[aria-pressed="true"] { background: var(--wit); border-color: var(--wit); color: var(--zwart); }
 
 .projecten { display: grid; gap: var(--s6); }
-.project { display: grid; gap: var(--s3); align-content: start; scroll-margin-top: calc(var(--kop) + var(--s3)); }
+.project { display: grid; gap: var(--s3); align-content: start; }
 .project[hidden] { display: none; }
 .project__tekst { display: grid; gap: var(--s1); }
 .project__tekst h2 { font-size: clamp(28px, 3vw, 40px); }

@@ -89,8 +89,8 @@ ul, ol { padding: 0; list-style: none; }
 .kop__logo { display: flex; align-items: center; min-height: 48px; flex: 0 1 auto; }
 .kop__logo img { width: auto; height: 24px; object-fit: contain; object-position: 0 50%; }
 .kop nav { display: flex; align-items: center; gap: var(--s1); }
-.kop .knop { min-height: 44px; padding: 0 var(--s2); font-size: 15px; flex: none; }
-.menuknop { display: grid; place-items: center; width: 48px; height: 48px; margin-right: -12px; padding: 0; border: 0; background: none; cursor: pointer; }
+.kop .knop { min-height: 44px; padding: 0 12px; font-size: 16px; flex: none; }
+.menuknop { flex: none; display: grid; place-items: center; width: 48px; height: 48px; margin-right: -12px; padding: 0; border: 0; background: none; cursor: pointer; }
 .menuknop i { grid-area: 1 / 1; width: 24px; height: 2px; background: currentColor; transition: transform .25s; }
 .menuknop i:first-child { transform: translateY(-4px); }
 .menuknop i:last-child { transform: translateY(4px); }
@@ -104,16 +104,16 @@ ul, ol { padding: 0; list-style: none; }
 .menu__links a[aria-current="page"] { color: var(--oranje); }
 .menu__contact { display: grid; gap: 0; color: var(--grijs); }
 .menu__contact a { display: flex; align-items: center; min-height: 48px; text-decoration: none; font-size: 18px; }
-@media (min-width: 375px) { .kop__logo img { height: 28px; } }
-@media (min-width: 400px) { .kop .knop { padding: 0 var(--s3); } }
+@media (min-width: 390px) { .kop__logo img { height: 28px; } }
+@media (min-width: 420px) { .kop .knop { padding: 0 var(--s3); } }
 @media (min-width: 960px) {
   .kop__logo img { height: 34px; }
-  .kop nav { gap: var(--s4); font-size: 15px; font-weight: 500; }
+  .kop nav { gap: var(--s4); font-size: 16px; font-weight: 500; }
   .menuknop, .menu__contact { display: none; }
   .menu { position: static; display: contents; visibility: visible; opacity: 1; }
   .menu__links { display: flex; gap: var(--s4); }
   .menu__links li:first-child { display: none; }  /* het logo is de link naar Home */
-  .menu__links a { padding: 12px 0; font-size: 15px; font-weight: 500; letter-spacing: 0; line-height: 1.6; }
+  .menu__links a { padding: 12px 0; font-size: 16px; font-weight: 500; letter-spacing: 0; line-height: 1.6; }
   .menu__links a:hover { color: var(--oranje); }
   .menu__links a[aria-current="page"] { color: var(--wit); text-decoration: underline; text-decoration-color: var(--oranje); text-decoration-thickness: 2px; text-underline-offset: 8px; }
   .kop .knop { padding: 0 var(--s3); }
@@ -137,7 +137,7 @@ ul, ol { padding: 0; list-style: none; }
 .speel svg { width: 36%; margin-left: 8%; fill: var(--zwart); }
 .speler__knop:hover .speel, a:hover .speel { background: var(--wit); }
 .speler.speelt .speler__knop, .speler.speelt > picture { display: none; }
-.speler__geluid { position: absolute; right: var(--s2); bottom: var(--s2); display: inline-flex; align-items: center; min-height: 44px; padding: 0 var(--s2); border: 0; border-radius: 99px; background: rgb(0 0 0 / .7); font-size: 15px; font-weight: 500; cursor: pointer; }
+.speler__geluid { position: absolute; right: var(--s2); bottom: var(--s2); display: inline-flex; align-items: center; min-height: 44px; padding: 0 var(--s2); border: 0; border-radius: 99px; background: rgb(0 0 0 / .7); font-size: 16px; font-weight: 500; cursor: pointer; }
 .speler__geluid:hover { background: var(--zwart); }
 
 /* Venster: de playvorm als uitsnede, opent als hij in beeld komt (--o van 0 naar 1) */
@@ -184,7 +184,7 @@ ul, ol { padding: 0; list-style: none; }
 .teken a:hover { text-decoration: underline; text-decoration-color: var(--oranje); text-decoration-thickness: 2px; text-underline-offset: 6px; }
 .lijn { grid-column: 1 / -1; padding-left: var(--s3); border-left: 3px solid var(--oranje); }
 .volg { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 0 var(--s4); }
-.klein { display: flex; flex-wrap: wrap; gap: 0 var(--s3); justify-content: space-between; margin-top: var(--s3); font-size: 14px; color: var(--grijs); }
+.klein { display: flex; flex-wrap: wrap; gap: 0 var(--s3); justify-content: space-between; margin-top: var(--s3); font-size: 16px; color: var(--grijs); }
 .klein nav, .klein p { display: flex; flex-wrap: wrap; align-items: center; gap: 0 var(--s3); }
 .klein a { display: inline-flex; align-items: center; min-height: 44px; text-decoration: none; }
 .klein a:hover { color: var(--wit); text-decoration: underline; text-underline-offset: 4px; }

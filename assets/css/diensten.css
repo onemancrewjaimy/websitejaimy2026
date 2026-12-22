@@ -1,6 +1,6 @@
 /* ONEMANCREW, Diensten: per dienst voor wie, wat je krijgt, een voorbeeldvideo en een knop */
 .sprong { display: flex; flex-wrap: wrap; gap: var(--s1); margin-top: var(--s1); }
-.sprong a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 var(--s2); border: 1px solid var(--lijn); border-radius: 99px; font-size: 15px; font-weight: 500; text-decoration: none; }
+.sprong a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 var(--s2); border: 1px solid var(--lijn); border-radius: 99px; font-size: 16px; font-weight: 500; text-decoration: none; }
 .sprong a:hover { border-color: var(--oranje); }
 
 .dienstblok .in { display: grid; gap: var(--s4); grid-template-areas: 'tekst' 'speler' 'knop'; }

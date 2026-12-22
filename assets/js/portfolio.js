@@ -51,6 +51,7 @@ export function initPortfolio() {
   }
 
   kies(new URLSearchParams(location.search).get('filter') || 'alles', { url: false });
-  naarAnker();
+  // Pas springen als de letters er zijn: anders verschuift de kop er nog onder
+  document.fonts.ready.then(() => requestAnimationFrame(naarAnker));
   addEventListener('hashchange', naarAnker);
 }

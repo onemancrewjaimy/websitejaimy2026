@@ -58,6 +58,8 @@ document.querySelectorAll('video[data-src]').forEach((v) => kijker.observe(v));
 document.querySelectorAll('[data-speler]').forEach((speler) => {
   const start = speler.querySelector('.speler__knop');
   start?.addEventListener('click', () => {
+    // Eén video tegelijk: wat elders speelt, stopt
+    document.querySelectorAll('video').forEach((v) => { if (!speler.contains(v)) v.pause(); });
     const youtube = speler.dataset.youtube;
     if (youtube) {
       // YouTube pas laden na een klik: sneller, en tot die tijd geen cookies van YouTube
@@ -78,8 +80,6 @@ document.querySelectorAll('[data-speler]').forEach((speler) => {
     video.loop = false;
     if (video.dataset.poster && !video.poster) video.poster = video.dataset.poster;
     speler.classList.add('speelt');
-    // Andere spelers stoppen: één video met geluid tegelijk
-    document.querySelectorAll('.speelt video').forEach((ander) => { if (ander !== video) ander.pause(); });
     video.currentTime = 0;
     video.play().catch(() => {});
     video.focus();
@@ -140,13 +140,31 @@ if (document.querySelector('[data-foto]')) {
   });
 }
 
-// Het 3D-logo staat alleen op Home en laadt pas na de eerste weergave
+// Het 3D-logo staat alleen op Home. Tot het draait staat het SVG-logo er al.
+// 2 s na het laden haalt de browser het script stil op; uitvoeren gebeurt bij de eerste
+// scroll, tik of toets, of uiterlijk 3,5 s later. Zo blijft de pagina eerst snel.
 const intro = document.getElementById('intro');
-if (intro) {
-  const start = () => import('./logo3d.min.js').catch((e) => console.warn('3D uit:', e.message));
-  const naLaden = () => ('requestIdleCallback' in window ? requestIdleCallback(start, { timeout: 1500 }) : setTimeout(start, 300));
-  if (!rustig) {
-    if (document.readyState === 'complete') naLaden();
-    else addEventListener('load', naLaden, { once: true });
-  }
+if (intro && root.classList.contains('live')) {
+  const bestand = new URL('./logo3d.min.js', import.meta.url).href;
+  let gestart = false;
+  const start = () => {
+    if (gestart) return;
+    gestart = true;
+    signalen.forEach((s) => removeEventListener(s, start));
+    import(bestand).catch((e) => { root.classList.remove('live'); console.warn('3D uit:', e.message); });
+  };
+  const signalen = ['scroll', 'pointerdown', 'touchstart', 'keydown', 'wheel'];
+  signalen.forEach((s) => addEventListener(s, start, { once: true, passive: true }));
+  const naLaden = () => {
+    // 2 s na het laden het script alvast ophalen (niet uitvoeren), zodat de eerste weergave voorgaat
+    setTimeout(() => {
+      const vooraf = document.createElement('link');
+      vooraf.rel = 'modulepreload';
+      vooraf.href = bestand;
+      document.head.append(vooraf);
+    }, 2000);
+    setTimeout(start, 3500);
+  };
+  if (document.readyState === 'complete') naLaden();
+  else addEventListener('load', naLaden, { once: true });
 }
