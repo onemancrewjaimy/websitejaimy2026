@@ -50,6 +50,7 @@
 html:not(.live) :is(.t2, .hint, #foto1, #kop1, .los) { display: none; }
 .live:not(.draait) #foto1 { display: none; }   /* poster en showreel pas laden als het 3D-logo draait */
 html:not(.live) #intro .scherm { min-height: 560px; }
+html:not(.live) .t1 { bottom: var(--s5); }   /* geen scrollhint: tekst lager, minder gat naar de showreel */
 .live .reel-los { display: none; }
 .reel-los .in { display: grid; gap: var(--s4); justify-items: start; }
 .reel-los .speler { width: 100%; }
@@ -67,7 +68,7 @@ html:not(.live) #intro .scherm { min-height: 560px; }
 .dienst .venster { order: -1; }
 .dienst p { margin-top: var(--s2); max-width: 38ch; color: var(--inkt); }
 .dienst .pijl { margin-top: var(--s2); }
-.aanbod .verder { margin-top: var(--s6); }
+.aanbod .verder { margin-top: var(--s5); }
 @media (min-width: 768px) {
   .dienst { grid-template-columns: 5fr 7fr; gap: var(--s7); align-items: center; margin-top: var(--s7); }
   .dienst .venster { order: 0; }
@@ -77,6 +78,8 @@ html:not(.live) #intro .scherm { min-height: 560px; }
 
 /* ---------- werk */
 .werk .in { display: grid; gap: var(--s6); }
+.werk .verder { margin-top: calc(var(--s5) - var(--s6)); }   /* link dichter bij het werk: 48 px */
+html:not(.live) .werk { padding-bottom: var(--vak); }        /* zonder 3D niet tegen de slotfoto aan */
 .film { display: grid; gap: var(--s3); text-decoration: none; }
 .film .still { position: relative; overflow: hidden; border-radius: var(--rond); aspect-ratio: 16 / 9; background: var(--grafiet); }
 .film .still img { width: 100%; height: 100%; object-fit: cover; transition: transform .8s cubic-bezier(.2, .7, .2, 1); }
@@ -88,5 +91,6 @@ html:not(.live) #intro .scherm { min-height: 560px; }
 .film:hover h3 { text-decoration-color: var(--oranje); }
 @media (min-width: 768px) {
   .werk .in { gap: var(--s7); }
+  .werk .verder { margin-top: calc(var(--s5) - var(--s7)); }
   .bij { grid-template-columns: 7fr 5fr; gap: var(--s2) var(--s7); align-items: start; }
 }
